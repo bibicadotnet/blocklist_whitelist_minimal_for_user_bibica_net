@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: Whitelist (ShadowWhisperer)
 ! Description: Exception rules that prevent false positives. Merged from bibicadotnet's manual allowlist, ShadowWhisperer's whitelist and the @@ exceptions found in the source blocklists. Use together with blocklists.txt.
-! Version: 2026.11.28.0851
-! Last modified: 28/11/2026 at 08:51 AM
+! Version: 2026.11.29.1533
+! Last modified: 29/11/2026 at 03:33 PM
 ! Expires: 12 hours (update frequency)
-! Source MD5: 76c20523ff48e8257e8c379070c7ac41
+! Source MD5: a91fda40362e47f75fab1ddab4645fd2
 ! GitHub: https://github.com/bibicadotnet/blocklist_whitelist_minimal_for_user_bibica_net
 ! Homepage: https://lists.bibica.net/whitelist.txt
 ! Syntax: AdGuard
-! Number of entries: 917
+! Number of entries: 919
 ! Size: 24.8 KB
 !
 @@-ds.metric.gstatic.com^|
@@ -106,6 +106,7 @@
 @@||api.facebook.com^
 @@||api.frameo.net^
 @@||api.hpsmart.com^
+@@||api.ipapi.is^
 @@||api.karte.io^|
 @@||api.meta.ndmdhs.com^
 @@||api.narrativ.com^
@@ -366,6 +367,7 @@
 @@||forum.notebookreview.com^|
 @@||fota-apis.samsungdm.com^
 @@||fpt.live.com^
+@@||freeipapi.com^
 @@||fresnel-events.vimeocdn.com^
 @@||fs.microsoft.com.akadns.net^
 @@||fs.microsoft.com^
