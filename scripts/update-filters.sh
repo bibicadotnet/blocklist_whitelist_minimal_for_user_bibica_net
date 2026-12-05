@@ -76,9 +76,9 @@ REMOTE_LISTS=(
 )
 
 MERGED_BLOCK_TITLE="Blocklist (ABPVN + AdGuard DNS + 1Hosts Lite)"
-MERGED_BLOCK_DESC="Ads, trackers and malware domains merged from AdGuard DNS filter, ABPVN (Vietnamese ads), 1Hosts Lite and bibicadotnet's custom list (CocCoc, MSN, DNS canary)."
+MERGED_BLOCK_DESC="Blocks Vietnamese and global ads, trackers, telemetry and malware with minimal breakage."
 MERGED_WHITE_TITLE="Whitelist (ShadowWhisperer)"
-MERGED_WHITE_DESC="Exception rules that prevent false positives. Merged from bibicadotnet's manual allowlist, ShadowWhisperer's whitelist and the @@ exceptions found in the source blocklists. Use together with blocklists.txt."
+MERGED_WHITE_DESC="Allowlist to prevent false positives and keep legitimate apps and websites working properly."
 
 # =============================================================================
 # Tiện ích
