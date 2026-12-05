@@ -1,15 +1,15 @@
 [Adblock Plus 2.0]
 ! Title: VeleSila yhosts: Chinese ads, trackers and malware
 ! Description: Hosts file maintained by VeleSila that blocks Chinese ads, trackers, telemetry and malicious domains.
-! Version: 2026.11.28.0851
-! Last modified: 28/11/2026 at 08:51 AM
+! Version: 2026.12.06.0626
+! Last modified: 06/12/2026 at 06:26 AM
 ! Expires: 12 hours (update frequency)
 ! Source: https://raw.githubusercontent.com/VeleSila/yhosts/master/hosts
 ! Source MD5: e51cd917be485d9725cbbf638a4f180b
 ! GitHub: https://github.com/bibicadotnet/blocklist_whitelist_minimal_for_user_bibica_net
 ! Homepage: https://lists.bibica.net/velesila_yhosts.txt
 ! Syntax: AdGuard
-! Number of entries: 4541
+! Number of entries: 4542
 ! Size: 87.5 KB
 !
 @@||pagead2.googlesyndication.com^
@@ -65,6 +65,7 @@
 |4171764.fls.doubleclick.net^
 |4g0.cc^
 |5.5ppt.net^
+|5.qqm98.com^
 |519332da.rtc.youme.im^
 |51yes.com^
 |526d.uunice.com^
@@ -655,6 +656,7 @@
 |api.mlinks.co^
 |api.mobgi.com^
 |api.mobula.sdk.duapps.com^
+|api.moogos.com^
 |api.mp.uc.cn^
 |api.newad.ifeng.com^
 |api.pingstart.com^
@@ -972,6 +974,7 @@
 |c2.l.qq.com^
 |c2.statcounter.com^
 |c3.gostats.cn^
+|c3.moogos.com^
 |c8.wangdq.com^
 |ca.banmamedia.com^
 |ca.w8.com.cn^
@@ -1019,7 +1022,6 @@
 |cdn.earnify.com^
 |cdn.fastclick.net^
 |cdn.flurry.com^
-|cdn.ggsfq.com^
 |cdn.hot-mob.com^
 |cdn.hpplay.com.cn^
 |cdn.hyperpromote.com^
@@ -1028,6 +1030,7 @@
 |cdn.jesgoo.com^
 |cdn.krxd.net^
 |cdn.media.innity.net^
+|cdn.moogos.com^
 |cdn.ndapp.com^
 |cdn.o333o.com^
 |cdn.optaim.com^
@@ -1129,7 +1132,6 @@
 |clkservice.youdao.com^
 |clkservice2.dict.youdao.com^
 |cloud.codenow.cn^
-|cloud.zyiis.net^
 |cloudcdn.dopa.com.cn^
 |cloudcdn.dopa.com^
 |cloudcdn.yousee.com^
@@ -1182,6 +1184,7 @@
 |code.bianxianwu.com^
 |code.fastclick.net^
 |code.hot-mob.com^
+|code.wantaico.com^
 |codenow.cn^
 |coinhive.com^
 |col.pagechoice.net^
@@ -1393,7 +1396,6 @@
 |diag-wd.gridsumdissector.com^
 |diagnostics.support.microsoft.com^
 |dialer.cdn.cootekservice.com^
-|dianrui.com^
 |digg.analytics.live.com^
 |dis.criteo.com^
 |dis.us.criteo.com^
@@ -1499,6 +1501,7 @@
 |dw.koudaibl.com^
 |dw.xcar.com.cn^
 |dwtracking.sdo.com^
+|dy886.cn^
 |dygang.kkcaicai.com^
 |dyna.agrantsem.com^
 |dynamic.aol.com^
@@ -1513,7 +1516,6 @@
 |e.ad.xiaomi.com^
 |e.aganj.com^
 |e.apxyz.com^
-|e.ayues.com^
 |e.banmamedia.com^
 |e.cn.miaozhen.com^
 |e.coenr.com^
@@ -1539,6 +1541,7 @@
 |e.sanitwealth.com^
 |e.szqifu.com^
 |e.tf.360.cn^
+|e.vaxyz.com^
 |e.vcaif.com^
 |e.xeihy.com^
 |e.xkqpco.com.com^
@@ -1565,7 +1568,6 @@
 |ef-dongfeng.tanx.com^
 |ef.opendsp.tanx.com^
 |efe25.t7wl8.cn^
-|ehdj.njguluyu.cn^
 |ei.cnzz.com^
 |eiv.baidu.com^
 |em.baidu.com^
@@ -1741,6 +1743,7 @@
 |ggdata1.cnr.cn^
 |ggic.cmvideo.cn^
 |ggle.lywf.me^
+|ggs.myzaker.com^
 |ggw.gusuwang.com^
 |ggw.watertu.com^
 |ggx.cmvideo.cn^
@@ -2103,7 +2106,6 @@
 |jifen.2345.com^
 |jifendownload.2345.cn^
 |jihehuaban.com.cn^
-|jihehuaban.com^
 |jimeilm.com^
 |jimg.iigs9.com^
 |jing.58.com^
@@ -2188,6 +2190,7 @@
 |kxlogo.knet.cn^
 |l.betrad.com^
 |l.fastapi.net^
+|l.glrcy.cn^
 |l.qq.com^
 |l.ujian.cc^
 |l.yidianzixun.com^
@@ -2310,7 +2313,6 @@
 |m.atm.youku.com^
 |m.aty.cp45.ott.cibntv.net^
 |m.aty.snmsohu.aisee.tv^
-|m.ayues.com^
 |m.bailingjiankang.com^
 |m.beacon.sina.com.cn^
 |m.biquge5200.cc^
@@ -2369,6 +2371,7 @@
 |m.tansuotv.com^
 |m.themee.cn^
 |m.u0r9.cn^
+|m.vaxyz.com^
 |m.vchiy.com^
 |m.vpon.com^
 |m.w82ph.cn^
@@ -2641,7 +2644,6 @@
 |nsclick.baidu.com^
 |nsclickvideo.baidu.com^
 |nspt.bdstatic.com^
-|nsxtob.cn^
 |nt.phpwind.com^
 |ntfsformac.cn^
 |o.4x25v.cn^
@@ -2921,12 +2923,13 @@
 |qianlong.adsame.com^
 |qipskd.cn^
 |qiyem.aiwen.cc^
+|qiyem.ejunshi.com^
 |qiyezs.aiwen.cc^
+|qiyezs.ejunshi.com^
 |qj.borsendental.com^
 |qpb.sohu.com^
 |qqpublic.qpic.cn^
 |qqshow2-item.qq.com^
-|qqt.zhw666.cn^
 |qr.coocaa.com^
 |qstore.inner.api.sj.360.cn^
 |quanjing.cnzz.com^
@@ -2965,6 +2968,7 @@
 |rcv.aiclk.com^
 |rcv.jesgoo.com^
 |rcv.mobad.ijinshan.com^
+|rcv.moogos.com^
 |rcv.union-wifi.com^
 |rd.adn.agrantsem.com^
 |rd.autohome.com.cn^
@@ -3061,6 +3065,7 @@
 |s.ddgjjj.com^
 |s.ddstu.com^
 |s.domob.cn^
+|s.doyo.cn^
 |s.fastapi.net^
 |s.go.sohu.com^
 |s.hyz86.com^
@@ -3279,7 +3284,6 @@
 |sccdn.f2zd.com^
 |scdown.qq.com^
 |scene.vip.xunlei.com^
-|scimg.27admin.com^
 |sclick.6rooms.com^
 |sclick.baidu.com^
 |screenshot.ninebox.cn^
@@ -3798,7 +3802,6 @@
 |tracking.babytree.com^
 |tracking.cat898.com^
 |tracking.lenzmx.com^
-|tracking.m6r.eu^
 |tracking.miui.com^
 |tracking.propellerads.com^
 |tracking.taboola.com^
@@ -3885,7 +3888,6 @@
 |uidesign.gbtcdn.com^
 |uimg.123hala.com^
 |uimg.1qwe3r.com^
-|uimg.27admin.com^
 |ulink.cc^
 |ulogs.umeng.com^
 |ultraiso.net^
@@ -3954,6 +3956,7 @@
 |v.lelangegg.cn^
 |v.szpaopao.com^
 |v.tf.360.cn^
+|v.u22l.cc^
 |v.vlion.cn^
 |v.zoepb.cn^
 |v1-feed.idreamsky.com^
@@ -4040,10 +4043,8 @@
 |w.sharethis.com^
 |w.waacorp.com^
 |w.xiaopiaoyou.com^
-|w.yinyuehu.cn^
 |w1.jinyueya.net^
 |w2528.com^
-|w3.yinyuehu.cn^
 |w6061.move7.com^
 |w88.go.com^
 |wa.gtimg.com^
@@ -4057,6 +4058,7 @@
 |wangdq.com^
 |wangmeng.baidu.com^
 |wannianli.bayimob.com^
+|wap.138lm.com^
 |wap.hot-mob.com^
 |wap.tanwan.com^
 |wap.wooboo.com.cn^
@@ -4141,7 +4143,6 @@
 |www.51.la^
 |www.51dql.com^
 |www.51link.com^
-|www.5293.com^
 |www.5634.com^
 |www.56yk.com^
 |www.57.com.cn^
@@ -4241,7 +4242,6 @@
 |www.flstudiochina.com^
 |www.flurry.com^
 |www.fu68.com^
-|www.gj500.com^
 |www.google-analytics.com^
 |www.googleadservices.com^
 |www.googletagmanager.com^
@@ -4265,7 +4265,6 @@
 |www.i1236.net^
 |www.iconworkshop.cn^
 |www.iiewl.com^
-|www.ilkwork.com^
 |www.imindmap.cc^
 |www.inmobi.com^
 |www.ipinyou.com^
@@ -4374,6 +4373,7 @@
 |www.vegaschina.cn^
 |www.voiceads.cn^
 |www.vpon.com^
+|www.w1a.cc^
 |www.wancai.com^
 |www.webdissector.com^
 |www.wenxuemi6.com^
@@ -4389,6 +4389,7 @@
 |www.xpjylc9977.com^
 |www.xshellcn.com^
 |www.xtgreat.com^
+|www.xxeden.com^
 |www.xxkhh.com^
 |www.xxxfeng.com^
 |www.ybtianxi.com^
@@ -4448,7 +4449,6 @@
 |xn--xhq9mt12cf5v.xn--io0a7i^
 |xnt.di2y21.top^
 |xpj1.net^
-|xpj2.net^
 |xpj3.net^
 |xpj8088.com^
 |xpjkf888.com^
@@ -4507,6 +4507,7 @@
 |z2.cnzz.com^
 |z4.cnzz.com^
 |z5.cnzz.com^
+|z5y.bnnxklj.cn^
 |z6.cnzz.com^
 |z7.cnzz.com^
 |z8.cnzz.com^
