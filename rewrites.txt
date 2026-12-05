@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: DNS Rewrites
-! Description: Custom DNS rewrite rules (CNAME/A overrides) for AdGuard Home & AdGuard DNS to optimize routing and bypass blocks.
+! Description: Redirects selected domains to faster CDNs and bypasses regional or ISP blocks.
 ! Expires: 12 hours (update frequency)
 ! Syntax: |domain^$dnsrewrite=target  (single pipe = exact match)
 ! GitHub: https://github.com/bibicadotnet/blocklist_whitelist_minimal_for_user_bibica_net
