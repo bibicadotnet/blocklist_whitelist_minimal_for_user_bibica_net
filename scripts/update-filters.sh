@@ -76,9 +76,9 @@ REMOTE_LISTS=(
 )
 
 MERGED_BLOCK_TITLE="Blocklist ABPVN, AdGuard DNS, 1Hosts Lite"
-MERGED_BLOCK_DESC="Blocks Vietnamese and global ads, trackers, telemetry and malware with minimal breakage."
+MERGED_BLOCK_DESC="Blocks Vietnamese and global ads, trackers, telemetry and malware."
 MERGED_WHITE_TITLE="Whitelist"
-MERGED_WHITE_DESC="Allowlist to prevent false positives and keep legitimate apps and websites working properly."
+MERGED_WHITE_DESC="Prevent false positives and keep legitimate apps and websites working properly."
 
 # =============================================================================
 # Tiện ích
