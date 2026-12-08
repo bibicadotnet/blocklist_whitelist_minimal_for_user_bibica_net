@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: Whitelist
 ! Description: Prevent false positives and keep legitimate apps and websites working properly.
-! Version: 2026.12.06.0638
-! Last modified: 06/12/2026 at 06:38 AM
+! Version: 2026.12.09.0313
+! Last modified: 09/12/2026 at 03:13 AM
 ! Expires: 12 hours (update frequency)
-! Source MD5: a91fda40362e47f75fab1ddab4645fd2
+! Source MD5: bc4b42b596f7065283957e47ae01b658
 ! GitHub: https://github.com/bibicadotnet/blocklist_whitelist_minimal_for_user_bibica_net
 ! Homepage: https://lists.bibica.net/whitelist.txt
 ! Syntax: AdGuard
-! Number of entries: 919
+! Number of entries: 920
 ! Size: 24.7 KB
 !
 @@-ds.metric.gstatic.com^|
@@ -844,6 +844,7 @@
 @@||tor.dan.me.uk^
 @@||torexit.dan.me.uk^
 @@||torimochi.line-apps.com^|
+@@||tourism.visitorlando.com^|
 @@||tr.rdrtr.com^|
 @@||track.aftership.com^
 @@||track.rutarget.ru^|
