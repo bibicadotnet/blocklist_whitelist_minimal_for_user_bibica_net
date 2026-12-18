@@ -1,15 +1,15 @@
 [Adblock Plus 2.0]
 ! Title: VeleSila yhosts: Chinese ads, trackers and malware
 ! Description: Hosts file maintained by VeleSila that blocks Chinese ads, trackers, telemetry and malicious domains.
-! Version: 2026.12.16.0759
-! Last modified: 16/12/2026 at 07:59 AM
+! Version: 2026.12.18.0820
+! Last modified: 18/12/2026 at 08:20 AM
 ! Expires: 12 hours (update frequency)
 ! Source: https://raw.githubusercontent.com/VeleSila/yhosts/master/hosts
 ! Source MD5: e51cd917be485d9725cbbf638a4f180b
 ! GitHub: https://github.com/bibicadotnet/blocklist_whitelist_minimal_for_user_bibica_net
 ! Homepage: https://lists.bibica.net/velesila_yhosts.txt
 ! Syntax: AdGuard
-! Number of entries: 4535
+! Number of entries: 4530
 ! Size: 87.3 KB
 !
 @@||pagead2.googlesyndication.com^
@@ -655,7 +655,6 @@
 |api.mlinks.co^
 |api.mobgi.com^
 |api.mobula.sdk.duapps.com^
-|api.moogos.com^
 |api.mp.uc.cn^
 |api.newad.ifeng.com^
 |api.pingstart.com^
@@ -727,6 +726,7 @@
 |app.xdrig.com^
 |app.xizi.com^
 |appdriver.cn^
+|appdriver.com.cn^
 |appget.cn^
 |applog.uc.cn^
 |applogapi.autohome.com.cn^
@@ -973,7 +973,6 @@
 |c2.l.qq.com^
 |c2.statcounter.com^
 |c3.gostats.cn^
-|c3.moogos.com^
 |c8.wangdq.com^
 |ca.banmamedia.com^
 |ca.w8.com.cn^
@@ -1029,7 +1028,6 @@
 |cdn.jesgoo.com^
 |cdn.krxd.net^
 |cdn.media.innity.net^
-|cdn.moogos.com^
 |cdn.ndapp.com^
 |cdn.o333o.com^
 |cdn.optaim.com^
@@ -1394,7 +1392,6 @@
 |diag-wd.gridsumdissector.com^
 |diagnostics.support.microsoft.com^
 |dialer.cdn.cootekservice.com^
-|dianrui.com^
 |digg.analytics.live.com^
 |dis.criteo.com^
 |dis.us.criteo.com^
@@ -2935,7 +2932,6 @@
 |r.dmp.sina.com.cn^
 |r.l.youku.com^
 |r.mail.163.com^
-|r.myadx.net^
 |r.pixgold.com^
 |r.trwl1.com^
 |r.zlongad.com^
@@ -2963,7 +2959,6 @@
 |rcv.aiclk.com^
 |rcv.jesgoo.com^
 |rcv.mobad.ijinshan.com^
-|rcv.moogos.com^
 |rcv.union-wifi.com^
 |rd.adn.agrantsem.com^
 |rd.autohome.com.cn^
@@ -3579,6 +3574,7 @@
 |stats.infzm.com^
 |stats.ipinyou.com^
 |stats.jpush.cn^
+|stats.magicwindow.cn^
 |stats.minghui.org^
 |stats.propellerads.com^
 |stats.wp.com^
@@ -4172,6 +4168,7 @@
 |www.aoyou1.top^
 |www.aoyou2.top^
 |www.appdriver.cn^
+|www.appdriver.com.cn^
 |www.appfh.com^
 |www.appodealx.com^
 |www.appsflyer.com^
@@ -4316,7 +4313,6 @@
 |www.optimix.cn^
 |www.pagechoice.net^
 |www.pdfexpert.cc^
-|www.pikacn.com^
 |www.pintour.com^
 |www.pj5189.com^
 |www.poke88.com^
@@ -4380,7 +4376,6 @@
 |www.xshellcn.com^
 |www.xtgreat.com^
 |www.xtwjx.cn^
-|www.xxeden.com^
 |www.xxkhh.com^
 |www.xxxfeng.com^
 |www.ybtianxi.com^
