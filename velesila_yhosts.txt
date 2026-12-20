@@ -1,16 +1,16 @@
 [Adblock Plus 2.0]
 ! Title: VeleSila yhosts: Chinese ads, trackers and malware
 ! Description: Hosts file maintained by VeleSila that blocks Chinese ads, trackers, telemetry and malicious domains.
-! Version: 2026.12.18.0820
-! Last modified: 18/12/2026 at 08:20 AM
+! Version: 2026.12.20.0846
+! Last modified: 20/12/2026 at 08:46 AM
 ! Expires: 12 hours (update frequency)
 ! Source: https://raw.githubusercontent.com/VeleSila/yhosts/master/hosts
 ! Source MD5: e51cd917be485d9725cbbf638a4f180b
 ! GitHub: https://github.com/bibicadotnet/blocklist_whitelist_minimal_for_user_bibica_net
 ! Homepage: https://lists.bibica.net/velesila_yhosts.txt
 ! Syntax: AdGuard
-! Number of entries: 4530
-! Size: 87.3 KB
+! Number of entries: 4536
+! Size: 87.4 KB
 !
 @@||pagead2.googlesyndication.com^
 |018520.com^
@@ -101,6 +101,7 @@
 |a-stage.tribalfusion.com^
 |a-stage1-origin.tribalfusion.com^
 |a-stage1.tribalfusion.com^
+|a-stage2.tribalfusion.com^
 |a-support.applovin.com^
 |a.77shw.com^
 |a.90370.com^
@@ -734,6 +735,7 @@
 |apps.corel.com^
 |apps.mobilityware.com^
 |apps2.cacafly.com^
+|appsupport.stargame.com^
 |appuu.cn^
 |appwall.api.airpush.com^
 |appx.cacafly.com^
@@ -3698,6 +3700,7 @@
 |tdc.qq.com^
 |tdcv3.talkingdata.net^
 |teinfo.wps.cn^
+|tejia.gaibang.fun^
 |telecommand.telemetry.microsoft.com^
 |telemetry.microsoft.com^
 |telemetry.urs.microsoft.com^
@@ -4323,6 +4326,7 @@
 |www.qchannel01.cn^
 |www.qchannel03.cn^
 |www.qchannel04.cn^
+|www.qinchugudao.com^
 |www.rubiconproject.com^
 |www.sa909.com^
 |www.shankejingling.com^
@@ -4376,6 +4380,7 @@
 |www.xshellcn.com^
 |www.xtgreat.com^
 |www.xtwjx.cn^
+|www.xxeden.com^
 |www.xxkhh.com^
 |www.xxxfeng.com^
 |www.ybtianxi.com^
@@ -4449,6 +4454,7 @@
 |xyoss.g.com.cn^
 |xz-development.oss-cn-beijing.aliyuncs.com^
 |y.5125129.com^
+|y.cgtte.com^
 |y.da.hunantv.com^
 |y.da.mgtv.com^
 |y.unilz588.com^
