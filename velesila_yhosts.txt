@@ -1,16 +1,16 @@
 [Adblock Plus 2.0]
 ! Title: VeleSila yhosts: Chinese ads, trackers and malware
 ! Description: Hosts file maintained by VeleSila that blocks Chinese ads, trackers, telemetry and malicious domains.
-! Version: 2026.12.20.0846
-! Last modified: 20/12/2026 at 08:46 AM
+! Version: 2026.12.23.0718
+! Last modified: 23/12/2026 at 07:18 AM
 ! Expires: 12 hours (update frequency)
 ! Source: https://raw.githubusercontent.com/VeleSila/yhosts/master/hosts
 ! Source MD5: e51cd917be485d9725cbbf638a4f180b
 ! GitHub: https://github.com/bibicadotnet/blocklist_whitelist_minimal_for_user_bibica_net
 ! Homepage: https://lists.bibica.net/velesila_yhosts.txt
 ! Syntax: AdGuard
-! Number of entries: 4536
-! Size: 87.4 KB
+! Number of entries: 4542
+! Size: 87.5 KB
 !
 @@||pagead2.googlesyndication.com^
 |018520.com^
@@ -63,6 +63,7 @@
 |4009997658.com^
 |404.safedog.cn^
 |4171764.fls.doubleclick.net^
+|477116.cc^
 |4g0.cc^
 |5.5ppt.net^
 |519332da.rtc.youme.im^
@@ -97,6 +98,7 @@
 |a-bj.vlion.cn^
 |a-cn.duoyi.com^
 |a-dev1.tribalfusion.com^
+|a-dsa-stage.tribalfusion.com^
 |a-s.tribalfusion.com^
 |a-stage.tribalfusion.com^
 |a-stage1-origin.tribalfusion.com^
@@ -1901,6 +1903,7 @@
 |iadctest.qwapi.com^
 |iadmat.nosdn.127.net^
 |ib.adnxs.com^
+|ic.aliyune.xyz^
 |ic.ksosoft.com^
 |ic.wps.cn^
 |icn.southmoney.com^
@@ -3429,6 +3432,7 @@
 |smr.snssdk.com^
 |smt.admaster.com.cn^
 |smucdn.com^
+|snap.snapmobile.asia^
 |sngmta.qq.com^
 |so.sina.cn^
 |sod.onelink.me^
@@ -3550,6 +3554,7 @@
 |static.m.sjzhushou.com^
 |static.mackeeper.com^
 |static.mediav.com^
+|static.snapmobile.asia^
 |static.t.agrantsem.com^
 |static.taboola.com^
 |static.wooboo.com.cn^
@@ -4129,6 +4134,7 @@
 |www.3388pjdc.com^
 |www.37cs.com^
 |www.4009997658.com^
+|www.4wad.com^
 |www.5066.net^
 |www.51.la^
 |www.51dql.com^
