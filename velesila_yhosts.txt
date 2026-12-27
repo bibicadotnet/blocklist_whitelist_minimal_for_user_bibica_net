@@ -1,16 +1,16 @@
 [Adblock Plus 2.0]
 ! Title: VeleSila yhosts: Chinese ads, trackers and malware
 ! Description: Hosts file maintained by VeleSila that blocks Chinese ads, trackers, telemetry and malicious domains.
-! Version: 2026.12.23.0718
-! Last modified: 23/12/2026 at 07:18 AM
+! Version: 2026.12.27.0731
+! Last modified: 27/12/2026 at 07:31 AM
 ! Expires: 12 hours (update frequency)
 ! Source: https://raw.githubusercontent.com/VeleSila/yhosts/master/hosts
 ! Source MD5: e51cd917be485d9725cbbf638a4f180b
 ! GitHub: https://github.com/bibicadotnet/blocklist_whitelist_minimal_for_user_bibica_net
 ! Homepage: https://lists.bibica.net/velesila_yhosts.txt
 ! Syntax: AdGuard
-! Number of entries: 4542
-! Size: 87.5 KB
+! Number of entries: 4503
+! Size: 86.8 KB
 !
 @@||pagead2.googlesyndication.com^
 |018520.com^
@@ -21,11 +21,11 @@
 |1.ad-locus.com^
 |1.aili.com^
 |1.letvlive.com^
-|1.nanrenwo.net^
 |1.qksapp.net^
 |1.tuxi.com.cn^
 |1.xilu.com^
 |1.yhzm.cc^
+|1.yitooo.net^
 |1178.shucong.com^
 |12i.cn^
 |13023.url.7wkw.com^
@@ -38,7 +38,6 @@
 |2.92caijing.com^
 |2.aili.com^
 |2.letvlive.com^
-|2.nanrenwo.net^
 |2.tuxi.com.cn^
 |2012.8684.com^
 |2016.sina.cn^
@@ -46,7 +45,6 @@
 |21.huanqiu.com^
 |2345api.dftoutiao.com^
 |2345apicode.dftoutiao.com^
-|245026.cc^
 |26gg.bnq86.com^
 |272829.cc^
 |3.iscrv.com^
@@ -166,7 +164,6 @@
 |ab.hysdknb.com^
 |abbyychina.com^
 |abc.douguo.com^
-|abckzo.cn^
 |ac.atpanel.com^
 |ac.mmstat.com^
 |acdcdn.com^
@@ -215,7 +212,6 @@
 |ad.bayescom.com^
 |ad.beihai365.com^
 |ad.beta.madserving.com^
-|ad.bloggerads.net^
 |ad.cacafly.com^
 |ad.dedecms.com^
 |ad.dev.360.cn^
@@ -329,6 +325,7 @@
 |adktrack.com^
 |adlaunch.moji.com^
 |adm.10jqka.com.cn^
+|adm.265g.com^
 |adm.easou.com^
 |adm.funshion.com^
 |adm.leju.com^
@@ -804,7 +801,6 @@
 |b2.0430.com^
 |b3.jandan.net^
 |b3.jiasudu666.com^
-|baby.yf898.com^
 |backup.lumion3d.com^
 |backup.lumion3d.net^
 |bad1.51gxqm.com^
@@ -911,7 +907,6 @@
 |bmvip.alimama.cn^
 |boardx.huanqiu.com^
 |boardy.huanqiu.com^
-|bodapet.com^
 |bolt.jebe.renren.com^
 |borsendental.com^
 |bp.mobad.ijinshan.com^
@@ -1043,7 +1038,6 @@
 |cdn.tanx.com^
 |cdn.tianmidian.com^
 |cdn.viglink.com^
-|cdn.wuxiqiangheng.com^
 |cdn.zampdsp.com^
 |cdn0.mobmore.com^
 |cdn1.lbesec.com^
@@ -1184,7 +1178,6 @@
 |code.37cs.com^
 |code.fastclick.net^
 |code.hot-mob.com^
-|code.wantaico.com^
 |codenow.cn^
 |coinhive.com^
 |col.pagechoice.net^
@@ -1358,7 +1351,6 @@
 |dc.meitustat.com^
 |dcads.sina.com.cn^
 |dcapps.disney.go.com^
-|dcci.adsame.com^
 |dcjs.cig.com.cn^
 |dd.iask.cn^
 |dd.toponad.com^
@@ -1421,7 +1413,6 @@
 |dlres.ind9ed.com^
 |dm.aizhan.com^
 |dm.bytedance.com^
-|dm.fsyzcs.com^
 |dm.oadz.com^
 |dm.pstatp.com^
 |dm.toutiao.com^
@@ -1443,7 +1434,6 @@
 |doubleclick.ctfile.com^
 |down.360.cn^
 |down.diannaodian.com^
-|down.ewo1617.com^
 |down.laomaotao.net^
 |down.winads.cn^
 |down.winbaicai.com^
@@ -1562,6 +1552,7 @@
 |edp2.adriver.ru^
 |edu-ad-test-cdn.cdn.bcebos.com^
 |ee.71zrh.cn^
+|ee.wz382.cn^
 |eezdx.erc.18183.com^
 |ef-dongfeng.tanx.com^
 |ef.opendsp.tanx.com^
@@ -1624,7 +1615,6 @@
 |fex.bdstatic.com^
 |fexclick.baidu.com^
 |ff.xue63.com^
-|ff123.hao0202.com^
 |fflsn.com^
 |fghmc.ga25.com^
 |file.apicvn.com^
@@ -1732,7 +1722,6 @@
 |gg.caixin.com^
 |gg.kkcaicai.com^
 |gg.qucaigg.com^
-|gg.uuu9.com^
 |gg.vidown.cn^
 |gg.xywy.com^
 |gg8888.cnfol.com^
@@ -1821,7 +1810,6 @@
 |hm.shuixyh.com^
 |hm2.cnzz.com^
 |hm3.cnzz.com^
-|hnb2c.adsame.com^
 |hnnzwhyy.com^
 |hoisin.coocaa.com^
 |hoisin.coocaatv.com^
@@ -1920,7 +1908,6 @@
 |ids1.deliver.ifeng.com^
 |ie8eamus.com^
 |ieonline.microsoft.com^
-|ifeng.adsame.com^
 |iflow.minfo.baofeng.net^
 |iflyad.bj.openstorage.cn^
 |iframes.awempire.com^
@@ -2074,12 +2061,10 @@
 |iyfnz.com^
 |j.adeaz.com^
 |j.baminw.cn^
-|j.biquge520.cc^
 |j.chaorenjiaoshi.com^
 |j.fd7c.com^
 |j.kfd3sm2c.com^
 |j.qiqivv.com^
-|j.qiqiww.com^
 |j.scswuliu.com^
 |j.sdqoi2d.com^
 |j.wit.qq.com^
@@ -2092,12 +2077,10 @@
 |jb.4hw.com.cn^
 |jc.0351dvd.cn^
 |jf.winads.cn^
-|jfdaily.adsame.com^
 |jhhkl.25ku.com^
 |ji.8881919.cc^
 |jian18.mumu01.com^
 |jiaoben.ganji.cn^
-|jiaoben.xinshipu.cn^
 |jiayi1.oss-cn-shanghai.aliyuncs.com^
 |jic.talkingdata.com^
 |jifen.2345.com^
@@ -2114,7 +2097,6 @@
 |jp.as.pptv.com^
 |jpush.html5.qq.com^
 |jqmt.qq.com^
-|jrj.adsame.com^
 |jrlt.beacon.qq.com^
 |js-agent.newrelic.com^
 |js-apac-ss.ysm.yahoo.com^
@@ -2175,7 +2157,6 @@
 |kgb-ifs.tanx.com^
 |kgmobilestat.kugou.com^
 |kingdeecn.cn^
-|kn.qzdaren.com^
 |kpshx.douguo.com^
 |kr.sybspools.com^
 |kstj.baidu.com^
@@ -2285,7 +2266,6 @@
 |lycos-eu.imrworldwide.com^
 |lz.whafwl.com^
 |m.1234567.com.cn^
-|m.12365chia.com^
 |m.168ey.com^
 |m.20mao.com^
 |m.3987.com^
@@ -2334,7 +2314,6 @@
 |m.guanren6.com^
 |m.guifei99.com^
 |m.gujinyue.com^
-|m.hdjy999.com^
 |m.hjues.com^
 |m.hogyp.com^
 |m.hyzui.com^
@@ -2351,7 +2330,6 @@
 |m.mxguan.com^
 |m.nejup.com^
 |m.obeip.com^
-|m.okuis.com^
 |m.phonthing.com^
 |m.pieaa.com^
 |m.pubbirdf.com^
@@ -2374,13 +2352,13 @@
 |m.vpon.com^
 |m.wooboo.com.cn^
 |m.wuqutu.com^
+|m.wz382.cn^
 |m.xeihy.com^
 |m.xhera.cn^
 |m.xingxd.com^
 |m.xkqpco.com.com^
 |m.yalayi.com^
 |m.yooli.com^
-|m.ysgsq.cn^
 |m.zzchuy.cn^
 |m1.asklib.com^
 |m1.daumcdn.net^
@@ -2419,7 +2397,6 @@
 |match.prod.bidr.io^
 |match.taboola.com^
 |material-ssl.mediav.com^
-|material.jfdaily.adsame.com^
 |material.mediav.com^
 |mathtype.cn^
 |matwbp.iask.sina.com.cn^
@@ -2483,7 +2460,6 @@
 |mipcache.bdstatic.com^
 |mipengine.baidu.com^
 |mivideo.g.mi.com^
-|mix.adsame.com^
 |mixer.cupid.ptqy.gitv.tv^
 |mixer.sina.cn^
 |mixern.sina.cn^
@@ -2579,7 +2555,6 @@
 |n.3g.163.com^
 |n.ads3-adnow.com^
 |n.amoad.com^
-|n.yyhanyu.cn^
 |n1.zuoyebang.cc^
 |n2.zuoyebang.cc^
 |n3.zuoyebang.cc^
@@ -2648,7 +2623,6 @@
 |oc.umeng.com^
 |oca.telemetry.microsoft.com^
 |odc.starwave.com^
-|oeeee.adsame.com^
 |oldk.gtifund.cn^
 |omgmta.play.aiseet.atianqi.com^
 |omgmta.play.cp81.ott.cibntv.net^
@@ -2911,13 +2885,11 @@
 |q1.cnzz.com^
 |q12.cnzz.com^
 |q14.cnzz.com^
-|qevcxo.cn^
 |qgnu18wo.sina.cn^
 |qhm1.cnzz.com^
 |qhm2.cnzz.com^
 |qi.wndlkj.com^
 |qianclick.baidu.com^
-|qianlong.adsame.com^
 |qipskd.cn^
 |qiyem.aiwen.cc^
 |qiyem.ejunshi.com^
@@ -2954,7 +2926,6 @@
 |raeqqe.cn^
 |rank.hit.china.com^
 |rapi.cmgadx.com^
-|rayli.adsame.com^
 |rbp.emea.mxptint.net^
 |rbp.mxptint.net^
 |rc-au.imrworldwide.com^
@@ -3002,7 +2973,6 @@
 |res.qhupdate.com^
 |res1.applovin.com^
 |rescn.u3.ucweb.com^
-|return.adsame.com^
 |revive.outin.cn^
 |rich.kuwo.cn^
 |rigel.baidustatic.com^
@@ -3530,6 +3500,7 @@
 |static.adzerk.net^
 |static.agrant.cn^
 |static.alimama.com^
+|static.apptrack.cn^
 |static.awempire.com^
 |static.baifendian.com^
 |static.baixingcdn.com^
@@ -3540,7 +3511,6 @@
 |static.fraudmetrix.cn^
 |static.front.xywy.com^
 |static.g.pptv.com^
-|static.gg.uuu9.com^
 |static.googleadsserving.cn^
 |static.gridsumdissector.com^
 |static.hotjar.com^
@@ -3589,7 +3559,6 @@
 |status.adroll.com^
 |stm-cdn.cn.miaozhen.com^
 |stm-collect.cn.miaozhen.com^
-|stnn.adsame.com^
 |store.ptqy.gitv.tv^
 |storm-api.ad4game.com^
 |storm.ad4game.com^
@@ -3647,7 +3616,6 @@
 |sys.zhangyue.com^
 |szb.aiyole.com^
 |t-l.play.aiseet.atianqi.com^
-|t.3apf.com^
 |t.58xs.com^
 |t.adbxb.cn^
 |t.ads.sohu.com^
@@ -3735,7 +3703,6 @@
 |tj.g.pptv.com^
 |tj.jinyuewang.cn^
 |tj.kugou.com^
-|tj.playcvn.com^
 |tj.tt1386.com^
 |tj.u17t.com^
 |tj.video.qq.com^
@@ -3832,12 +3799,12 @@
 |trk.taboola.com^
 |tsis.jpush.cn^
 |tt.toponad.com^
-|tt123.hao0202.com^
 |ttjx-online.cn-hangzhou.log.aliyuncs.com^
 |ttt.agrantsem.com^
 |ttt4.agrantsem.com^
 |tu.baixing.com^
 |tu.biddingx.com^
+|tu.cvnad.com^
 |tui.gtimg.com^
 |tuijian.baidu.com^
 |tunion-api.m.taobao.com^
@@ -3942,7 +3909,6 @@
 |uuboos.com^
 |uuidapi.yunos.com^
 |uuidksinc.net^
-|uusee.adsame.com^
 |uzixia.zwdu.com^
 |v.9y88.com^
 |v.acgshenshicha.cn^
@@ -4015,7 +3981,6 @@
 |vip.qqxwf.com^
 |vip.zhuba8.com^
 |vipauth.hpplay.cn^
-|vipwx.zhong-zhu.com^
 |visariomedia.com^
 |visualscience.external.bbc.co.uk^
 |vlive.qqvideo.tc.qq.com^
@@ -4284,7 +4249,6 @@
 |www.kingdeecn.cn^
 |www.laomaotao.net^
 |www.laoqu123.com^
-|www.lessplay.com^
 |www.linezing.com^
 |www.logoshejishi.com^
 |www.lx167.com^
@@ -4438,7 +4402,6 @@
 |xiazai.crossoverchina.com^
 |xiazai.pdfexpert.cc^
 |xifs.tanx.com^
-|xinhuanet.adsame.com^
 |xji.qwxcs.com^
 |xls.go.sohu.com^
 |xmindchina.cn^
@@ -4552,5 +4515,3 @@
 |zzjs2.firefang.cn^
 |zzpush.58.com^
 |zzsdtzb.com^
-|zzy.mipujia.com^
-|zzy1.mipujia.com^
