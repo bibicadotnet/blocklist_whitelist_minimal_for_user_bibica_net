@@ -1,15 +1,15 @@
 [Adblock Plus 2.0]
 ! Title: VeleSila yhosts: Chinese ads, trackers and malware
 ! Description: Hosts file maintained by VeleSila that blocks Chinese ads, trackers, telemetry and malicious domains.
-! Version: 2026.12.27.0731
-! Last modified: 27/12/2026 at 07:31 AM
+! Version: 2026.12.29.0754
+! Last modified: 29/12/2026 at 07:54 AM
 ! Expires: 12 hours (update frequency)
 ! Source: https://raw.githubusercontent.com/VeleSila/yhosts/master/hosts
 ! Source MD5: e51cd917be485d9725cbbf638a4f180b
 ! GitHub: https://github.com/bibicadotnet/blocklist_whitelist_minimal_for_user_bibica_net
 ! Homepage: https://lists.bibica.net/velesila_yhosts.txt
 ! Syntax: AdGuard
-! Number of entries: 4503
+! Number of entries: 4504
 ! Size: 86.8 KB
 !
 @@||pagead2.googlesyndication.com^
@@ -101,7 +101,6 @@
 |a-stage.tribalfusion.com^
 |a-stage1-origin.tribalfusion.com^
 |a-stage1.tribalfusion.com^
-|a-stage2.tribalfusion.com^
 |a-support.applovin.com^
 |a.77shw.com^
 |a.90370.com^
@@ -129,6 +128,7 @@
 |a.vlion.cn^
 |a.xywy.com^
 |a.youdao.com^
+|a0c.cn^
 |a1.img.static.youmi.net^
 |a1.oadz.com^
 |a1.peoplecdn.cn^
@@ -325,7 +325,6 @@
 |adktrack.com^
 |adlaunch.moji.com^
 |adm.10jqka.com.cn^
-|adm.265g.com^
 |adm.easou.com^
 |adm.funshion.com^
 |adm.leju.com^
@@ -734,7 +733,6 @@
 |apps.corel.com^
 |apps.mobilityware.com^
 |apps2.cacafly.com^
-|appsupport.stargame.com^
 |appuu.cn^
 |appwall.api.airpush.com^
 |appx.cacafly.com^
@@ -1388,6 +1386,7 @@
 |diag-wd.gridsumdissector.com^
 |diagnostics.support.microsoft.com^
 |dialer.cdn.cootekservice.com^
+|dianrui.com^
 |digg.analytics.live.com^
 |dis.criteo.com^
 |dis.us.criteo.com^
@@ -1552,6 +1551,7 @@
 |edp2.adriver.ru^
 |edu-ad-test-cdn.cdn.bcebos.com^
 |ee.71zrh.cn^
+|ee.u4q2.cn^
 |ee.wz382.cn^
 |eezdx.erc.18183.com^
 |ef-dongfeng.tanx.com^
@@ -2348,6 +2348,7 @@
 |m.tansuotv.com^
 |m.themee.cn^
 |m.u0r9.cn^
+|m.u4q2.cn^
 |m.vchiy.com^
 |m.vpon.com^
 |m.wooboo.com.cn^
@@ -3405,6 +3406,7 @@
 |snap.snapmobile.asia^
 |sngmta.qq.com^
 |so.sina.cn^
+|so.tsscnw.cn^
 |sod.onelink.me^
 |soft.jiegeng.com^
 |sohutv.m.cn.miaozhen.com^
@@ -3572,6 +3574,7 @@
 |su.8881919.cc^
 |su.bdimg.com^
 |su.bdstatic.com^
+|suedai.com^
 |sugar.zhihu.com^
 |suo.im^
 |super.cat898.com^
@@ -3673,7 +3676,6 @@
 |tdc.qq.com^
 |tdcv3.talkingdata.net^
 |teinfo.wps.cn^
-|tejia.gaibang.fun^
 |telecommand.telemetry.microsoft.com^
 |telemetry.microsoft.com^
 |telemetry.urs.microsoft.com^
@@ -4350,7 +4352,6 @@
 |www.xshellcn.com^
 |www.xtgreat.com^
 |www.xtwjx.cn^
-|www.xxeden.com^
 |www.xxkhh.com^
 |www.xxxfeng.com^
 |www.ybtianxi.com^
