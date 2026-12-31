@@ -1,15 +1,15 @@
 [Adblock Plus 2.0]
 ! Title: VeleSila yhosts: Chinese ads, trackers and malware
 ! Description: Hosts file maintained by VeleSila that blocks Chinese ads, trackers, telemetry and malicious domains.
-! Version: 2026.12.29.0754
-! Last modified: 29/12/2026 at 07:54 AM
+! Version: 2026.12.31.0835
+! Last modified: 31/12/2026 at 08:35 AM
 ! Expires: 12 hours (update frequency)
 ! Source: https://raw.githubusercontent.com/VeleSila/yhosts/master/hosts
 ! Source MD5: e51cd917be485d9725cbbf638a4f180b
 ! GitHub: https://github.com/bibicadotnet/blocklist_whitelist_minimal_for_user_bibica_net
 ! Homepage: https://lists.bibica.net/velesila_yhosts.txt
 ! Syntax: AdGuard
-! Number of entries: 4504
+! Number of entries: 4506
 ! Size: 86.8 KB
 !
 @@||pagead2.googlesyndication.com^
@@ -96,7 +96,6 @@
 |a-bj.vlion.cn^
 |a-cn.duoyi.com^
 |a-dev1.tribalfusion.com^
-|a-dsa-stage.tribalfusion.com^
 |a-s.tribalfusion.com^
 |a-stage.tribalfusion.com^
 |a-stage1-origin.tribalfusion.com^
@@ -783,6 +782,7 @@
 |ayidaye.m.zwdu.com^
 |b.77shw.com^
 |b.admedia.com^
+|b.am15.net^
 |b.appjiagu.com^
 |b.baiy.net^
 |b.code.tanwanyx.com^
@@ -928,6 +928,7 @@
 |c.adsco.re^
 |c.agrant.cn^
 |c.agrantsem.com^
+|c.am15.net^
 |c.amazon-adsystem.com^
 |c.appjiagu.com^
 |c.autohome.com.cn^
@@ -1386,7 +1387,6 @@
 |diag-wd.gridsumdissector.com^
 |diagnostics.support.microsoft.com^
 |dialer.cdn.cootekservice.com^
-|dianrui.com^
 |digg.analytics.live.com^
 |dis.criteo.com^
 |dis.us.criteo.com^
@@ -4006,8 +4006,10 @@
 |w.sharethis.com^
 |w.waacorp.com^
 |w.xiaopiaoyou.com^
+|w.yinyuehu.cn^
 |w1.jinyueya.net^
 |w2528.com^
+|w3.yinyuehu.cn^
 |w6061.move7.com^
 |w88.go.com^
 |wa.gtimg.com^
