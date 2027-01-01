@@ -1,15 +1,15 @@
 [Adblock Plus 2.0]
 ! Title: HaGeZi Multi LIGHT: Basic protection (ads, trackers, telemetry)
 ! Description: Lightweight list that blocks ads, trackers, metrics, telemetry and some badware with minimal breakage. Best for weak devices or when no admin is around to unblock things.
-! Version: 2027.01.01.2242
-! Last modified: 01/01/2027 at 10:42 PM
+! Version: 2027.01.02.0504
+! Last modified: 02/01/2027 at 05:04 AM
 ! Expires: 12 hours (update frequency)
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt
-! Source MD5: dd478abf0cd38da05840dd46f95b54ac
+! Source MD5: 8b8dc37ff848c533a4a9632196c32dae
 ! GitHub: https://github.com/bibicadotnet/blocklist_whitelist_minimal_for_user_bibica_net
 ! Homepage: https://lists.bibica.net/hagezi_light.txt
 ! Syntax: AdGuard
-! Number of entries: 101745
+! Number of entries: 101585
 ! Size: 2.28 MB
 !
 @@||pagead2.googlesyndication.com^
@@ -240,7 +240,6 @@
 ||08gamer.com^
 ||08heb61d3.com^
 ||08pkgxft0u.com^
-||090600.xyz^
 ||090675.weebly.com^
 ||092109.com^
 ||093093.jp^
@@ -477,9 +476,11 @@
 ||101widgets.com^
 ||101worksheets.com^
 ||102.112.2o7.net^
+||102.apiserv.org^
 ||1024gongxiang.com^
 ||1024mzs.pw^
 ||1028.me^
+||103.chtsite.com^
 ||103092804.com^
 ||1031show.net^
 ||1040window.org^
@@ -1555,7 +1556,6 @@
 ||2356e.v.fwmrm.net^
 ||236tw11.com^
 ||237369.com^
-||2381280.xyz^
 ||23civw6cl.com^
 ||23dx6xe42.com^
 ||23hssicm9.de^
@@ -2752,6 +2752,7 @@
 ||5dimes.com^
 ||5dycay3rr.com^
 ||5e0ee51bda.b446e82525.com^
+||5e0styd60.com^
 ||5e124.v.fwmrm.net^
 ||5e529.v.fwmrm.net^
 ||5e57z52eg13ni9rrvcoh9qj.cfd^
@@ -3187,7 +3188,6 @@
 ||75a1no-cdn-settings.appsflyersdk.com^
 ||75bg8nhzf4kngjg.cfd^
 ||75myro85izl8nb5uhyl7cf21qlh.cfd^
-||75nf-u5gn-4wz2eo-yxfrh-8qjz.pages.dev^
 ||75ww.com^
 ||760a131226.com^
 ||761jj.com^
@@ -3318,6 +3318,7 @@
 ||7hc4wv-cdn-settings.appsflyersdk.com^
 ||7hc5zpcv6.com^
 ||7hls4nizt.com^
+||7hyy.com^
 ||7i0ndc-cdn-settings.appsflyersdk.com^
 ||7i0ndc-inapps.appsflyersdk.com^
 ||7i0ndc-launches.appsflyersdk.com^
@@ -3505,7 +3506,6 @@
 ||846.move7.com^
 ||84602.v.fwmrm.net^
 ||847h7f51.de^
-||848trk.com^
 ||84c20.v.fwmrm.net^
 ||84c8cc9f-cb9pban5.cname.ebis.ne.jp^
 ||84gs08xe1.com^
@@ -4506,7 +4506,6 @@
 ||abackmentor.com^
 ||abadhya.com^
 ||abadit5rckb.com^
-||abadit5rckd.com^
 ||abaftcorral.com^
 ||abaftwetly.com^
 ||abagifts.com^
@@ -4813,7 +4812,6 @@
 ||accesrewards.web.app^
 ||access-analyze.org^
 ||accessdocu.b-cdn.net^
-||accessdomain.com^
 ||accessi.it^
 ||accessibledialoguethen.com^
 ||accessintel.com^
@@ -9547,7 +9545,6 @@
 ||aem.golfgalaxy.com^
 ||aembtielaekdf.online^
 ||aemediatraffic.com^
-||aemetblog.es^
 ||aemetrics.aliexpress.ru^
 ||aemmfiu.cc^
 ||aemvtngyslyzh.site^
@@ -10099,7 +10096,6 @@
 ||ahsolqaw.in^
 ||ahui123.cn^
 ||ahuramazda.org^
-||ahvthkkjbmacr.com^
 ||ahwdctomlghib.space^
 ||ahwgunvtlhefp.online^
 ||ahxldgy.com^
@@ -12449,7 +12445,6 @@
 ||analytics.bayut.com^
 ||analytics.bcf.ch^
 ||analytics.bchic.de^
-||analytics.bd.upside.cloud^
 ||analytics.be-inf.ai^
 ||analytics.beammp.com^
 ||analytics.beamtenfux.de^
@@ -17617,7 +17612,6 @@
 ||api-taboola.com^
 ||api-telemetry.servers.getgo.com^
 ||api-v2.shareitgames.com^
-||api-v4.prod.first-id.fr^
 ||api-vidaaasst.hismarttv.com^
 ||api-visitor-analytics.intercom.com^
 ||api-vn.4dvertible.com^
@@ -17856,7 +17850,6 @@
 ||apiproxy-logging-s4-a123fa8d414246ea.elb.us-west-2.amazonaws.com^
 ||apipub.oumma.com^
 ||apis.com.br^
-||apiserv.org^
 ||apishlyglossa.cfd^
 ||apishow.babybus.com^
 ||apishowstats.babybus.com^
@@ -17874,7 +17867,6 @@
 ||apk-2.online^
 ||apkcar.com^
 ||apkdeposit.com^
-||apkevery.com^
 ||apkhacks.com^
 ||apklaj-attr.appsflyersdk.com^
 ||apklaj-cdn-settings.appsflyersdk.com^
@@ -17942,7 +17934,6 @@
 ||apollo-us.com^
 ||apollofind.com^
 ||apolloprogram.io^
-||apollus24.com^
 ||apologiesbackyardbayonet.com^
 ||apologiesneedleworkrising.com^
 ||apologyale.com^
@@ -18854,7 +18845,6 @@
 ||aspservice.jp^
 ||aspshalers.com^
 ||aspyhobbil.com^
-||asqawnbcap.in^
 ||asqconn.com^
 ||asqmmzpdteihs.website^
 ||asquaremarys.cfd^
@@ -19098,7 +19088,6 @@
 ||atherapp-analytics.ather.io^
 ||athingjocelin.qpon^
 ||athletewindfall.com^
-||athletic-harmony.com^
 ||athlg.com^
 ||athodydspakedankle.cfd^
 ||athuselevadores.com.br^
@@ -19560,6 +19549,7 @@
 ||aven9.com^
 ||avenidacacatua.com^
 ||avenidageranic.cyou^
+||avenlio.eu.cc^
 ||aventyret.se^
 ||avenuea.com^
 ||average-statement.com^
@@ -19567,7 +19557,6 @@
 ||averinierne.cyou^
 ||avertunanimouslythreaten.com^
 ||avestastupendfreit.cyou^
-||aveta-code.com^
 ||avfay.com^
 ||avfxntowvyswv.site^
 ||avgony.xyz^
@@ -19755,7 +19744,6 @@
 ||aws-edge-10273753.io^
 ||aws-ire-alb-net-pro-matomo-80-257676970.eu-west-1.elb.amazonaws.com^
 ||aws-serverless-tools-telemetry.us-west-2.amazonaws.com^
-||aws-v2-cdn.token.im^
 ||aws.fwmrm.net^
 ||aws3-i-lb-noti-beacon-proxy-81c95c8f8625ff4d.elb.eu-west-1.amazonaws.com^
 ||awssgp0-files.fds.api.xiaomi.com^
@@ -20396,7 +20384,6 @@
 ||bankonbetcasinobonus.fr^
 ||bankruptcyaftercorona.com^
 ||banksim-telemetry.strongbowgames.com^
-||banktoday.de^
 ||banlieuopiningpangene.cyou^
 ||banmax.com^
 ||bannacksubfeu.cyou^
@@ -21090,7 +21077,6 @@
 ||bedewerknorhmndjinni.cfd^
 ||bedikahpoleathrive.qpon^
 ||bednar.biz^
-||bedocum.com^
 ||bedoyocrepey.cyou^
 ||bedraildogemartes.cfd^
 ||bedrownwarren.click^
@@ -21332,7 +21318,6 @@
 ||berkahjaya.id^
 ||berkhangungor.com^
 ||berle.ru^
-||berliner-echo.de^
 ||berlitnunbgg.firebaseapp.com^
 ||bermnowy.rest^
 ||bermudacovid.com^
@@ -21345,6 +21330,7 @@
 ||berritiber.cyou^
 ||berryhillfarmgwent.com^
 ||berrytots.com^
+||bershkastore.shop^
 ||bertherarthral.cyou^
 ||bertherplotty.cyou^
 ||bertinresiant.qpon^
@@ -21447,7 +21433,6 @@
 ||bestpriceonly.com^
 ||bestpricerealestate.com.au^
 ||bestreamwise.com^
-||bestrelationsdigital.de^
 ||bestridrabbleunhope.cfd^
 ||bestsearch.net^
 ||bestsizeservice.top^
@@ -21557,7 +21542,6 @@
 ||betterbanners.org^
 ||betterbannerscloud.com^
 ||betterbonnet.pro^
-||betterbrowseai.com^
 ||bettercollective.rocks^
 ||betterdisplay.dev^
 ||betterdomino.com^
@@ -21605,7 +21589,6 @@
 ||bewashgloater.qpon^
 ||beweepsjuliana.com^
 ||bewerbungsexperte.com^
-||bewertungsklinik.de^
 ||bewhidare.com^
 ||beworkfangagoulan.qpon^
 ||beworrybellis.com^
@@ -21777,6 +21760,7 @@
 ||biaofopdakxok.space^
 ||biaxalwoibe.com^
 ||biazfamilycom.122.2o7.net^
+||bibecaopupa.autos^
 ||biberonambler.qpon^
 ||biberonsirebuba.cfd^
 ||bibleearthquake.com^
@@ -21942,7 +21926,6 @@
 ||bikon.xyz^
 ||bikremcom.122.2o7.net^
 ||biktvbcom.122.2o7.net^
-||bikup.app^
 ||bikvuecom.122.2o7.net^
 ||bil.su^
 ||bilaloclipper.cfd^
@@ -22076,7 +22059,6 @@
 ||birthdayinabox.com.102.122.2o7.net^
 ||bisa-aja.my.id^
 ||bisagrewiverns.cyou^
-||bisairtooneep.net^
 ||biscuitmamas.com^
 ||biscuitpanics.rest^
 ||biserezoned.click^
@@ -22166,7 +22148,6 @@
 ||bitumennat.com^
 ||bitvavonew.top^
 ||bitvavonews.top^
-||bitwardenmanagements.com^
 ||bitxtrad.com^
 ||bityalezjdkmo.online^
 ||biuisz9ss.com^
@@ -22279,7 +22260,6 @@
 ||bkibtbefjo.com^
 ||bkjblyuukoavf.site^
 ||bkjhqkohal.com^
-||bkkgaming88.com^
 ||bkkwedding.com^
 ||bkmmafrixfake.website^
 ||bkobvbznffrqy.website^
@@ -22899,7 +22879,6 @@
 ||bonsai-garden.com^
 ||bonsaidahlia.com^
 ||bonsaidrizzle.info^
-||bontent.powvideo.net^
 ||bonusbitcoin.co^
 ||bonuscaf.com^
 ||bonuscake.ru^
@@ -23232,7 +23211,6 @@
 ||bracketauthorizedportray.com^
 ||braconamphion.click^
 ||bracontabil-com-br.webap02.redehost.net^
-||bradenstoke.com^
 ||bradinfo.org^
 ||bradycorporation.122.2o7.net^
 ||bradyid.com.102.122.2o7.net^
@@ -23274,6 +23252,7 @@
 ||brandlock.io^
 ||brandmeacademy.com^
 ||brandmetrics.com^
+||brandonaartis.shop^
 ||brandontoner.goatcounter.com^
 ||brandreachsys.com^
 ||brands.kmsmep.com^
@@ -23529,7 +23508,6 @@
 ||broilerroseous.click^
 ||broken-fun.com^
 ||brokenbeauty.net^
-||broker.emqx.io^
 ||broker.hivemq.com^
 ||brokerbabe.com^
 ||brolink1s.site^
@@ -24042,6 +24020,7 @@
 ||buvhlspktqqoi.online^
 ||buwal.uni-wuppertal.de^
 ||buwnlhktpeqlc.space^
+||buwoxaurexi.autos^
 ||buxineparisianscoshed.com^
 ||buxineprocess.cyou^
 ||buy-link.ru^
@@ -24249,7 +24228,6 @@
 ||byyyaldwwyy.com^
 ||byzixibyvusagi.com^
 ||bz-ad-lgsmartad-com.aws-prd.net^
-||bz-af.de^
 ||bz-info-lgsmartad-com.aws-prd.net^
 ||bz-rdx2-lgtvsdp-com.aws-prd.net^
 ||bz.cnjianzhan.net^
@@ -24466,7 +24444,6 @@
 ||c4-ads-creative-prod.s3.eu-west-1.amazonaws.com^
 ||c43v645rpolt89529v2pesifn.litix.io^
 ||c4bh4h9jk7vpo4crv7fyboe6h21qpq.cfd^
-||c4cgmn8trk.com^
 ||c4tracking01.com^
 ||c4urql-cdn-settings.appsflyersdk.com^
 ||c4urql-launches.appsflyersdk.com^
@@ -24689,6 +24666,7 @@
 ||cam-analytics.nzxt.com^
 ||cam-content.com^
 ||cam-pixel-tracker-prod.azure-api.net^
+||cam4-france.fr^
 ||cam4tracking.com^
 ||camadmin.ru^
 ||camailwhickerruddles.cyou^
@@ -24808,7 +24786,6 @@
 ||candyai.love^
 ||candybeautyproducts.com^
 ||candyoffers.com^
-||candypeak.de^
 ||candywethers.cyou^
 ||canekilttantrum.com^
 ||canelasipid.com^
@@ -24922,7 +24899,6 @@
 ||captiveimpossibleimport.com^
 ||capture-api.ap3prod.com^
 ||captureleaderdigestion.com^
-||capturetheaction.com.au^
 ||capturly.com^
 ||caqbmyavw.com^
 ||caqduggreq.in^
@@ -25090,7 +25066,6 @@
 ||cartoonnetwork.com.102.122.2o7.net^
 ||cartoonnetworkla.com^
 ||cartoonnetworknewmedia.122.2o7.net^
-||cartoonporn.tv^
 ||cartoonrecruit.goatcounter.com^
 ||cartoonrecruitblog.goatcounter.com^
 ||cartophushaby.cfd^
@@ -25320,7 +25295,6 @@
 ||castee.com^
 ||casteschagoma.com^
 ||castfilly.com^
-||castflowzone.com^
 ||castlebrae.co.nz^
 ||castlereach.com^
 ||castoola.com^
@@ -25461,7 +25435,6 @@
 ||cbso.uk.net^
 ||cbsooaywxukwm.space^
 ||cbstctshoywvv.space^
-||cbtopsites.com^
 ||cbtzmwxhhbikw.online^
 ||cbvbujjk.xyz^
 ||cbvngyngaulfa.space^
@@ -26338,7 +26311,6 @@
 ||chat-analytics.zuzana.ai^
 ||chat-deep.ai^
 ||chat-gpt.com^
-||chat-gpt.org^
 ||chat-insights.getstream.io^
 ||chat1.jd.com^
 ||chat123002.com^
@@ -26360,6 +26332,7 @@
 ||chattgpt.cc^
 ||chattigreeks.click^
 ||chattysnaps.com^
+||chaturbate-france.fr^
 ||chatursply.com^
 ||chatwaifuapp.com^
 ||chauffebois.store^
@@ -26692,7 +26665,6 @@
 ||chsrkred.com^
 ||chsuwimcgsyvl.site^
 ||chtntr.com^
-||chtsite.com^
 ||chtwyiucdvurb.online^
 ||chubbyexemplaryhardiness.com^
 ||chubsrepeat.qpon^
@@ -26764,6 +26736,7 @@
 ||ciboriababasu.cfd^
 ||cibptyzwua.in^
 ||cibtrwfdwjvfo.site^
+||cibtvisas.com^
 ||cicerupscrewlagers.qpon^
 ||cichlidcorkedunhood.cfd^
 ||ciclismovalenciano.com^
@@ -26789,6 +26762,7 @@
 ||cigygozsqgnmt.online^
 ||cihangcapital.com^
 ||ciibigpicture.in^
+||cijelaasoco.autos^
 ||cikelly.com^
 ||cilhjtkchzcqg.site^
 ||ciliaexactrheme.qpon^
@@ -27485,7 +27459,6 @@
 ||clnqcnqldrfts.site^
 ||cloabobra.cyou^
 ||clobberprocurertightwad.com^
-||clobberthecorona.com^
 ||clockangrilypotter.com^
 ||clocksleucic.com^
 ||clocksuch.com^
@@ -28473,7 +28446,6 @@
 ||commercial-analytics-collector.news.co.uk^
 ||commercialhalftime.com^
 ||commercialvalue.org^
-||commerseen.com^
 ||commissioncrusher.com^
 ||commissionfactory.com.au^
 ||commissionhero.com^
@@ -28559,7 +28531,6 @@
 ||comunicazioni.bancamediolanum.it^
 ||comunidadponiente.com^
 ||comunidadvidacr.com^
-||conaded.org^
 ||conanttopspin.com^
 ||conative.de^
 ||conative.network^
@@ -28710,6 +28681,7 @@
 ||connexpay.fr^
 ||connext-fd-gnbrate4fjhjb3f7.z01.azurefd.net^
 ||connextra.com^
+||connieaayers.shop^
 ||conningawlskumara.cyou^
 ||connsdipnoid.com^
 ||connxpayl.fr^
@@ -29343,6 +29315,7 @@
 ||cosinsremorid.com^
 ||cosmeddicted.com^
 ||cosmeticapampa.com.ar^
+||cosmetics-eu.shop^
 ||cosmi.io^
 ||cosmicfundboost.com^
 ||cosmictower.ch^
@@ -29669,6 +29642,7 @@
 ||covid19filters.com^
 ||covid19guards.com^
 ||covid19haitik2d.info^
+||covid19healthcarelawyers.com^
 ||covid19healthdiaries.com^
 ||covid19healthliteracyproject.com^
 ||covid19homesellerplan.com^
@@ -30156,7 +30130,6 @@
 ||creambananaforty.com^
 ||creambeetle.com^
 ||creamedpresay.cfd^
-||creaminstaller.com^
 ||creasedbalcon.cyou^
 ||creasereturndisplayed.com^
 ||creatablegluesurvival.com^
@@ -30205,7 +30178,6 @@
 ||creativeconsortiuminspired.com^
 ||creativedot.net^
 ||creativeepidemic.app^
-||creativeinthetimeofcovid.com^
 ||creativekids.org.in^
 ||creatives-ak.sascdn.com^
 ||creatives-cdn.appsflyer.com^
@@ -30273,7 +30245,6 @@
 ||cresamylategoony.cyou^
 ||crestanads.com^
 ||crestlinequantumgptai.net^
-||crestlinequantumgptapp.com^
 ||crestolaven.com^
 ||cresus2.fr^
 ||cresuscasinofrance.fr^
@@ -30793,7 +30764,6 @@
 ||cum.fr^
 ||cumberlandcountyprogressives.com^
 ||cumbersomeplenty.com^
-||cumception.com^
 ||cumppphnizdyp.space^
 ||cunasreno.cfd^
 ||cunda.ai^
@@ -31157,7 +31127,6 @@
 ||czmpdq.com^
 ||cznjfnlosgkob.online^
 ||cznzorthcvkvi.online^
-||czobtijuhx.in^
 ||czpjygfmfkjyy.online^
 ||czpvcjyjgpxza.site^
 ||czqmc.com^
@@ -32596,6 +32565,7 @@
 ||dalinwilliams.goatcounter.com^
 ||dalisayshop.com^
 ||dalla.eu^
+||dallasareynolds.shop^
 ||dallavel.com^
 ||dalleeclats.com^
 ||dalnicka.cz^
@@ -33284,7 +33254,6 @@
 ||daznpfkkuujek.online^
 ||dazu57wmpm14b.cloudfront.net^
 ||dazxkfkneqjnq.online^
-||dazzcam.org^
 ||dazzl.vip^
 ||dazzlingalmond.biz^
 ||dazzlingbass.com^
@@ -33312,7 +33281,6 @@
 ||dbinc.122.2o7.net^
 ||dbios.org^
 ||dbjgerjoxzdmq.space^
-||dbklitservicesupdate.webflow.io^
 ||dblarson.com^
 ||dblendcoatings.com^
 ||dblks.net^
@@ -33327,7 +33295,6 @@
 ||dbwnavacspyxc.space^
 ||dbxkzizfgildn.site^
 ||dbzhotfyrsqtu.online^
-||dbzy.tv^
 ||dbzy5.com^
 ||dc-cdp.credit-agricole.it^
 ||dc-dragate-cn.heytapmobi.com^
@@ -33474,7 +33441,6 @@
 ||ddspb.com^
 ||ddszuecklamvl.space^
 ||ddt02.com^
-||ddt4all.com^
 ||ddtfebcdxicgq.website^
 ||ddtinlixyausy.website^
 ||ddtkbhbqdssha.website^
@@ -33532,7 +33498,6 @@
 ||dealflair.com^
 ||deals.innocode.no^
 ||dealshamza.cyou^
-||dealshik.com^
 ||dealspicks.com^
 ||dealtnubbin.qpon^
 ||dealtoneoddly.com^
@@ -33563,6 +33528,7 @@
 ||deboitetinctsalow.cfd^
 ||debonesglycic.click^
 ||debony.xyz^
+||deborahahutcherson.shop^
 ||deboutgang.web.app^
 ||debrafieldcorpfr.firebaseapp.com^
 ||debridetweed.cyou^
@@ -33981,7 +33947,6 @@
 ||desixnxx2.net^
 ||deskbabes.com^
 ||desklks.com^
-||deskpins.com^
 ||desktop-dna.osp.opera.software^
 ||deskunfortunate.com^
 ||deskwizz.com^
@@ -35323,6 +35288,7 @@
 ||don-bet-casino.fr^
 ||donado.ru^
 ||donagggfdfgzd.space^
+||donaldayoung.shop^
 ||donalhumpier.cfd^
 ||donalise.com^
 ||donasdonegociosicredi.com.br^
@@ -35557,8 +35523,6 @@
 ||dowryhandgripballot.com^
 ||dowsingaceratelotted.cyou^
 ||doxbin.com^
-||doxbin.fr^
-||doxbin.site^
 ||doxbin.website^
 ||doylymagnify.com^
 ||doyroevtmrqgh.site^
@@ -35715,13 +35679,11 @@
 ||dreamertrompil.com^
 ||dreamforya.com^
 ||dreamlikefostergala.com^
-||dreamloomx.nl^
 ||dreammember-journey.com^
 ||dreamsdome.com^
 ||dreamserve.dev^
 ||dreamteamaffiliates.com^
 ||dreamvacationweek.com.102.122.2o7.net^
-||dreamwatchevent.com^
 ||dreamytabs.com^
 ||dreamzonekochi.com^
 ||drechselwebshop.com^
@@ -35823,6 +35785,7 @@
 ||droolyanosia.cyou^
 ||droopedpaining.cyou^
 ||droopssnigataxia.cyou^
+||dropaxfario.cfd^
 ||dropbbase.com^
 ||dropbooks.tv^
 ||dropkickmedia.com^
@@ -35926,7 +35889,6 @@
 ||dsh-otel-collector.deepseeksvc.com^
 ||dsh1ct2zrfakt.cloudfront.net^
 ||dsh7ky7308k4b.cloudfront.net^
-||dshidmini.com^
 ||dshjbu.com^
 ||dshsnxfcjwdhpe.com^
 ||dshyhadtvfetk.online^
@@ -36383,7 +36345,6 @@
 ||dwnewstoday.com^
 ||dwnlds.co^
 ||dwnm2295blvjq.cloudfront.net^
-||dwphonetest.com^
 ||dwpifu-cdn-settings.appsflyersdk.com^
 ||dwpifu-launches.appsflyersdk.com^
 ||dwqc4k-attr.appsflyersdk.com^
@@ -36551,7 +36512,6 @@
 ||e-planning.net^
 ||e-postada.firebaseapp.com^
 ||e-pyrzyce.pl^
-||e-ranok.com.ua^
 ||e-referrer.com^
 ||e-serviceparts.info^
 ||e-taekwang.com^
@@ -36559,7 +36519,6 @@
 ||e-traffix.de^
 ||e-varnava.ru^
 ||e-vignette.cz^
-||e-visa.ie^
 ||e-visaindia.com^
 ||e-volution.ai^
 ||e-why.net^
@@ -36783,7 +36742,6 @@
 ||easyadsapp.com^
 ||easyanti-cheat.com^
 ||easyaround.st^
-||easybcd.org^
 ||easybestdeals.com^
 ||easyca.ca^
 ||easycredit.pro^
@@ -36805,7 +36763,6 @@
 ||easying-f6b8c.firebaseapp.com^
 ||easying-f8b8c.firebaseapp.com^
 ||easying-f9b8c.web.app^
-||easyjoy.me^
 ||easylummos.com^
 ||easynew98.shop^
 ||easynewsify.cyou^
@@ -36843,7 +36800,6 @@
 ||eawlyrypfeats.website^
 ||eaziparish.com^
 ||eazqiicorbzpm.site^
-||eazy-tech.de^
 ||eb9dc0ac-scxitlgt.cname.ebis.ne.jp^
 ||ebaay.it^
 ||ebads.net^
@@ -37385,7 +37341,6 @@
 ||eieuzc3cdi.com^
 ||eiffeltower-tickets.fr^
 ||eigbxvnpedwcv.site^
-||eigdeutschland.de^
 ||eightcolor.com^
 ||eightcontented.com^
 ||eighthsjalapic.cyou^
@@ -38390,7 +38345,6 @@
 ||eroahogayjnxf.website^
 ||erocm.com^
 ||erodates.pl^
-||erogazo-sekurosu.com^
 ||erogazopple.com^
 ||erogenypiddler.click^
 ||erohub.com^
@@ -38481,7 +38435,6 @@
 ||esearchvision.com^
 ||esellerate.net^
 ||esepc.com^
-||eset.co.il^
 ||eshkol.io^
 ||eshkol.one^
 ||esignal.com.102.122.2o7.net^
@@ -38801,6 +38754,7 @@
 ||euqoofchikhzy.space^
 ||euqozxmnjvfdb.online^
 ||euqvdiipmkpqt.space^
+||eur-snowboots.shop^
 ||eurebia.net^
 ||eureca2008.net^
 ||eureenergyserrage.cyou^
@@ -38897,7 +38851,6 @@
 ||event-analytics.mercuryo.io^
 ||event-api-cs.stardust-tv.com^
 ||event-api.rdstation.com.br^
-||event-catch.com^
 ||event-collector-lb-478759435.us-east-1.elb.amazonaws.com^
 ||event-collector-prod-use1-1328100352.us-east-1.elb.amazonaws.com^
 ||event-collector.moviesanywhere.com^
@@ -39466,13 +39419,13 @@
 ||exphyqtiehvre.space^
 ||expialidosius.com^
 ||expiringfestivemowing.com^
+||explainplaysettwisting.com^
 ||explatspurner.cyou^
 ||exploitenterprise.com^
 ||exploitsubdivide.com^
 ||explorads.com^
 ||explorads.media^
 ||explore-site.com^
-||explorerpatcher.net^
 ||explorerpatcher.org^
 ||expo-max.com^
 ||exponential.com^
@@ -39895,6 +39848,7 @@
 ||faggrim.com^
 ||fagidsflbophd.site^
 ||fagottehoggee.com^
+||fagysuasugi.autos^
 ||fahlmrlbsoyxu.space^
 ||fahrschule-vati.de^
 ||fahrzeugteile-shop.com^
@@ -40423,7 +40377,6 @@
 ||feldbusch-ankauf.de^
 ||feldot.com^
 ||felinepresume.com^
-||felixrudek.de^
 ||felixspin1.fr^
 ||felixspinjouer.fr^
 ||felixspricht.goatcounter.com^
@@ -40522,6 +40475,7 @@
 ||festyy.com^
 ||fet20kdo93.com^
 ||fetabrines.com^
+||fetafeoqury.autos^
 ||fetchfurniture.com^
 ||fetchperiodic.com^
 ||fetchtest.com^
@@ -40802,19 +40756,16 @@
 ||filmcomm.net^
 ||filmcool.ru^
 ||filmentier-vf.com^
-||filmhunt.pl^
 ||filmingphoto.com^
 ||filmiser.pl^
 ||filmlair.com^
 ||filmm.me^
 ||filmmagic.com.102.122.2o7.net^
 ||filmnice.com^
-||filmobaza.pl^
 ||filmoteka.tv^
 ||filmow.pl^
 ||filmplus.ru^
 ||filoplimsol.click^
-||filser.pl^
 ||filter5222.goatcounter.com^
 ||filterblade.org^
 ||filterspiping.com^
@@ -41308,7 +41259,6 @@
 ||flowkbought.qpon^
 ||flowkgurdlepenlop.cfd^
 ||flowln.com^
-||flowmediaworks.com^
 ||flowmetriclab.online^
 ||flowsearch.info^
 ||flowtec.com.br^
@@ -41911,7 +41861,6 @@
 ||frameplay.gg^
 ||fran.frvr.com^
 ||france-finances.com^
-||france-registre.com^
 ||francedocument.fr^
 ||francetvreplay.fr^
 ||francfinance.fr^
@@ -42232,7 +42181,6 @@
 ||frugalfiestas.com^
 ||fruitflan.com^
 ||fruitmarrowreversal.com^
-||fruitmisty.co.in^
 ||frutrun.com^
 ||fruzstowpmodule.cyou^
 ||fryingschanz.com^
@@ -42505,7 +42453,6 @@
 ||funtoyplanet.com^
 ||funukghkefdfm.space^
 ||funxkfkwuzzrx.site^
-||funyme.com^
 ||fuonrw-cdn-settings.appsflyersdk.com^
 ||fuonrw-inapps.appsflyersdk.com^
 ||fuonrw-launches.appsflyersdk.com^
@@ -42652,7 +42599,6 @@
 ||fxavdiifzfjbw.website^
 ||fxayenbztjzdg.website^
 ||fxce.com^
-||fxcentrum.com^
 ||fxclub.org^
 ||fxdbfl-cdn-settings.appsflyersdk.com^
 ||fxdbfl-inapps.appsflyersdk.com^
@@ -43020,7 +42966,6 @@
 ||gamehouse.com^
 ||gameinstaller.ru^
 ||gamejump.site^
-||gamelade.vn^
 ||gamelogs-ttxq.tataxingqiu.com^
 ||gameloverz.com^
 ||gamemine.com^
@@ -43537,7 +43482,6 @@
 ||generic.gmx.net^
 ||generic.web.de^
 ||genericdianawitty.com^
-||genericeupills.com^
 ||generous-snow.com^
 ||genesisandlightcenter.org^
 ||genesisbank.com^
@@ -43700,7 +43644,6 @@
 ||get-bryo.com^
 ||get-derila.com^
 ||get-express-vpn.online^
-||get-fuugu.com^
 ||get-go.com.102.122.2o7.net^
 ||get-gx.net^
 ||get-itagpro.com^
@@ -44058,7 +44001,6 @@
 ||gigglegrowlworrisome.com^
 ||gigglergangism.qpon^
 ||giglotakenesdepucel.cfd^
-||gigroupholding.com^
 ||gigsmanhowls.top^
 ||gihernimmer.cfd^
 ||gihmex.com^
@@ -44238,7 +44180,6 @@
 ||glandalongtruce.com^
 ||glandscountrush.com^
 ||glansfulmarilvaite.cyou^
-||glanzlampen.com^
 ||glaoxxxppcvwz.site^
 ||glaredamorphalyam.qpon^
 ||glaredlotosessamekhs.qpon^
@@ -44887,7 +44828,6 @@
 ||google-shopping.sapoapps.vn^
 ||google20.net^
 ||googleads-cn.com^
-||googleads.googleapis.com^
 ||googleadservices-cn.com^
 ||googleadsserving.cn^
 ||googleanalytics.com^
@@ -45087,7 +45027,6 @@
 ||gpt-ai.tips^
 ||gptcusnrxxawp.site^
 ||gptgmtrevgszw.space^
-||gpu2027.top^
 ||gpu2rbzpe.com^
 ||gpulzsyqernuh.space^
 ||gpumiyhdnxpuj.website^
@@ -46204,7 +46143,6 @@
 ||h4g3z1-light.web.app^
 ||h4tmdz92jq.com^
 ||h4z2ko7lb.com^
-||h5.isnssdk.com^
 ||h5.tv.mi.com^
 ||h516.thereporteronline.com^
 ||h559.stamfordadvocate.com^
@@ -46811,7 +46749,6 @@
 ||hdbkome.com^
 ||hdbmmpjli.com^
 ||hdbtop.com^
-||hdcreditvn.com^
 ||hdczw5-attr.appsflyersdk.com^
 ||hdczw5-cdn-settings.appsflyersdk.com^
 ||hdczw5-conversions.appsflyersdk.com^
@@ -46843,7 +46780,6 @@
 ||hdvhrz-inapps.appsflyersdk.com^
 ||hdvhrz-launches.appsflyersdk.com^
 ||hdvhrz-register.appsflyersdk.com^
-||hdwallpaper.com.co^
 ||hdxczgidobero.space^
 ||hdxxpp.com^
 ||hdztargtptjik.online^
@@ -47008,9 +46944,7 @@
 ||helios.g2a.com^
 ||helium-mobile-prod-metrics.s3.us-west-2.amazonaws.com^
 ||heliumads.com^
-||heliumcircle.com^
 ||helix.bitformations.ca^
-||hellas-darmstadt.de^
 ||hellay.net^
 ||hellboost.com^
 ||hellcase.io^
@@ -48026,7 +47960,6 @@
 ||hot.m.shouji.360tpcdn.com^
 ||hot4k.org^
 ||hotadultcontent.com^
-||hotapi-va.isnssdk.com^
 ||hotbbuvifu.cc^
 ||hotbcivuya.today^
 ||hotbedsleafdom.com^
@@ -48350,7 +48283,6 @@
 ||htmlhubing.xyz^
 ||htneakzcupxkt.space^
 ||htnibirsppwyx.online^
-||htogibvazka.in^
 ||htpanel.com^
 ||htpgfceptxrel.online^
 ||htphhoyfjjupe.site^
@@ -48575,7 +48507,6 @@
 ||hutwxuscfnqjw.space^
 ||huuryuu.com^
 ||huuww.com^
-||huwaqeagexy.autos^
 ||huwgjgf.icu^
 ||huwnqlojtpasa.website^
 ||huxqkait.firebaseapp.com^
@@ -48870,7 +48801,6 @@
 ||i.idio.co^
 ||i.im8health.com^
 ||i.insideweather.com^
-||i.isnssdk.com^
 ||i.jaxxon.com^
 ||i.jonesroadbeauty.com^
 ||i.littlesleepies.com^
@@ -48917,7 +48847,6 @@
 ||i1.go2yd.com^
 ||i138.keski-hame.fi^
 ||i16-tb.isnssdk.com.edgekey.net^
-||i16-tb.isnssdk.com^
 ||i2.fsastore.com^
 ||i2.ptwp.pl^
 ||i2019.jp^
@@ -49172,7 +49101,6 @@
 ||icg-in.com^
 ||icg-in.info^
 ||icgirls.com^
-||ichannel.isnssdk.com^
 ||ichef.com.au^
 ||ichemia.pl^
 ||ichfzso7f.com^
@@ -49821,7 +49749,6 @@
 ||imagingprelawpuzzle.com^
 ||imailsmtp.com^
 ||imamuenaebetugif.xyz^
-||imansport.ir^
 ||imaretbirses.com^
 ||imarker.ru^
 ||imarketservices.com^
@@ -49947,7 +49874,6 @@
 ||immigrantdistantassure.com^
 ||immigrationacre.com^
 ||immitmalkite.click^
-||immo-news24.de^
 ||immortal.st^
 ||immortaldoer.com^
 ||immoxdzdke.com^
@@ -50261,7 +50187,6 @@
 ||indiapackersandmovers.in^
 ||indiatouragency.com^
 ||indiavisa-online.org^
-||indiavisa.co.uk^
 ||indiavisa.com^
 ||indiavisa.org^
 ||indicative.com^
@@ -50319,7 +50244,6 @@
 ||infamous-maximum.com^
 ||infamouscomer.com^
 ||infantileclass.pro^
-||infatica-sdk.io^
 ||infectiousmedia.com^
 ||infeeddumbcow.com^
 ||infeltcrestal.com^
@@ -50536,7 +50460,6 @@
 ||inoe.name^
 ||inone517.com^
 ||inorbitad.com^
-||inovacegroup.com.br^
 ||inovarte.com.mk^
 ||inovasitehost.com.br^
 ||inpa29d7r79.com^
@@ -50644,6 +50567,8 @@
 ||inspoloji.com^
 ||inssep.pl^
 ||insta.reduct.ru^
+||instacoquine-app.fr^
+||instacoquine.fr^
 ||instadrama.site^
 ||instafinder.com^
 ||instagram-account-verification.monikariecke.de^
@@ -51267,6 +51192,7 @@
 ||ismwhoosis.cfd^
 ||ismyagiosdiodont.cyou^
 ||isn.nl^
+||isnssdk.com^
 ||iso100.ru^
 ||isoamylhagbuts.com^
 ||isobarswhitier.qpon^
@@ -51409,6 +51335,7 @@
 ||itsaol.com^
 ||itsdata.map.baidu.com^
 ||itseagleswig.com^
+||itseasy.com^
 ||itsmaden.com^
 ||itsmatchtime.com^
 ||itsmymoneyjournal.info^
@@ -51689,6 +51616,7 @@
 ||j76bzj49x3kiexb.cfd^
 ||j7b5e91q85i2kw7lcpjxxeoeio756.cfd^
 ||j7pca1-launches.appsflyersdk.com^
+||j7yfj0pn6.com^
 ||j877xwr3nl45w83n.cfd^
 ||j8mhuw8noquh6n.cyou^
 ||j927.statnews.com^
@@ -51950,16 +51878,13 @@
 ||jcbnozxsotycs.website^
 ||jcbvxknlgmbrr.site^
 ||jccabinets.us^
-||jccgeneralcontractor.com^
 ||jcchasezofficial.com^
 ||jccic.jp^
 ||jccleaning.us^
-||jccleaningmaintenance.com^
 ||jccnakuru.org^
 ||jccogoldandsterlingsilverjewelrycastingservicesandprices.com^
 ||jccoir.com^
 ||jcconstructionconsulting.com^
-||jccounselingcenter.com^
 ||jccppartners.com^
 ||jccre.com^
 ||jccvaxsiojjiu.online^
@@ -52379,7 +52304,6 @@
 ||jks-gmbh.de^
 ||jkskhei.com^
 ||jktushfdtiazj.space^
-||jkuaxpogro.in^
 ||jkvoqhtethcvl.space^
 ||jkwctrvfhrgdp.space^
 ||jkx1w6el24tb2fbccq2tz8ltehc4j8.cfd^
@@ -52859,7 +52783,6 @@
 ||jscoinminer.com^
 ||jsconfig.adsafeprotected.com^
 ||jscount.com^
-||jsdeliver.net^
 ||jsdelvr.com^
 ||jsdikro5nj.com^
 ||jsecoin.com^
@@ -54096,7 +54019,6 @@
 ||kindoccasion.pro^
 ||kindredplc.com^
 ||kine.web4me.fr^
-||kineticharbor.com^
 ||kinetiksoft.com^
 ||king-of-india-doetinchem.nl^
 ||king11.xyz^
@@ -54605,7 +54527,6 @@
 ||koromias.com^
 ||korpimaanvalo.fi^
 ||korrelate.net^
-||kortfilmfestivalen.no^
 ||koryarmorer.qpon^
 ||kososearthed.com^
 ||kost.tv^
@@ -54753,6 +54674,7 @@
 ||krrmfqpeaebek.space^
 ||kruglyashka.link^
 ||krumanunsmote.com^
+||krush-match.dotomi.com^
 ||krushmedia.com^
 ||krut.link^
 ||krutilka.net^
@@ -55267,6 +55189,7 @@
 ||labels-analytics.tech-arms.io^
 ||labersa.com^
 ||labexholzgmbh.de^
+||labimeyleza.autos^
 ||laboratoriocusmai.it^
 ||laboratoriodiagnose.com^
 ||laboratoriovision.com.br^
@@ -55731,7 +55654,6 @@
 ||ldfyjedytzkpx.space^
 ||ldgnrtn.com^
 ||ldgwfzopxopoq.online^
-||ldhy.click^
 ||ldiukrhlzqxus.space^
 ||ldjchxxckstvq.space^
 ||ldldzsxhyrojs.space^
@@ -55848,7 +55770,6 @@
 ||learnelement.ir^
 ||learnihinder.com^
 ||learnmore.protiviti.com^
-||learnn-docs.com^
 ||learnpython-ads.datacamp.com^
 ||learntchain.com^
 ||learntermux.tech^
@@ -56623,7 +56544,6 @@
 ||live-draw-hk-tercepat.xyz^
 ||live-events.ono.axp.amazon-adsystem.com^
 ||live-ifs.tanx.com^
-||live-legerdesktop.wixstudio.com^
 ||live-player-log.zijieapi.com^
 ||live-tfs-omnilytics.azurewebsites.net^
 ||live-video-log16-normal-alisg.tiktokv.com^
@@ -56661,6 +56581,7 @@
 ||liveheroes.com^
 ||liveintent.com^
 ||liveitup.com.102.122.2o7.net^
+||livejasmin-app.fr^
 ||livejasmin-hack.com^
 ||livekombucha.ca^
 ||liveledger.created.app^
@@ -56716,7 +56637,6 @@
 ||liyelaowu.cn^
 ||lizardstresser.su^
 ||lizasbeautyparlour.com^
-||lizasrvp.in^
 ||lizdombrowski.com^
 ||lj43bm3y8.com^
 ||ljarrxvavlquc.online^
@@ -57005,6 +56925,7 @@
 ||lockoutphotons.cyou^
 ||lockrumsinusal.com^
 ||locksadvancedrelease.com^
+||locksmithachievehostility.com^
 ||lockuplookup.com^
 ||lockvisitingdisprove.com^
 ||lockywinder.com^
@@ -57086,7 +57007,6 @@
 ||log-lf.snssdk.com^
 ||log-lq.snssdk.com^
 ||log-mediation.easemobi.net^
-||log-mva.isnssdk.com^
 ||log-nontt.bytegsdk.com^
 ||log-operate-1.eye4.cn^
 ||log-pq.shopfully.cloud^
@@ -57210,7 +57130,6 @@
 ||log.immergo.tv^
 ||log.internetat.tv^
 ||log.ireader.com^
-||log.isnssdk.com^
 ||log.iypkb6.com^
 ||log.jackpotfriendsslots.com^
 ||log.jackpotmasterslots.com^
@@ -57842,6 +57761,7 @@
 ||lovelydatings.com^
 ||lovelydrum.com^
 ||lovelyinduced.com^
+||lovelyiqar.click^
 ||lovelypackage.com^
 ||lovelysearch.com^
 ||loveonpurpose.com^
@@ -58166,7 +58086,6 @@
 ||luiosmardc.ink^
 ||luisardo.com^
 ||luisrivera.com^
-||lujynyakuha.autos^
 ||lukas.goatcounter.com^
 ||lukpiot0dz.ru^
 ||lukycat.com^
@@ -58639,6 +58558,7 @@
 ||macularregauge.cfd^
 ||mad-consist.com^
 ||mad-sound.com^
+||mad.dwphonetest.com^
 ||madadsmedia.com^
 ||madamconducted.com^
 ||madamecam.com^
@@ -58648,6 +58568,7 @@
 ||madcasinofr1.fr^
 ||madcasinoo.fr^
 ||madcheddar.net^
+||madd8.com^
 ||maddenwiped.com^
 ||madeiracityschools.screenconnect.com^
 ||madeireirafarias.com.br^
@@ -58749,7 +58670,6 @@
 ||magiskmanager.com^
 ||magiskmodule.com^
 ||magiskroot.com^
-||magistiq.com^
 ||magistv.video^
 ||magiuscasino.fr^
 ||magiusfr.fr^
@@ -59219,7 +59139,6 @@
 ||martted.com^
 ||martyrgotrajacharkas.cyou^
 ||martyrspitifulnatick.qpon^
-||marugroup.net^
 ||marvellousmachine.net^
 ||marvinbales.com^
 ||marwoodworkshop.com^
@@ -59317,7 +59236,6 @@
 ||matchedintoapandemic.com^
 ||matcheshonoraryunderwater.com^
 ||matchetforaged.cyou^
-||matchinlovee.com^
 ||matchjunkie.com^
 ||matchmix.jp^
 ||matchsinglesonly.com^
@@ -59897,7 +59815,6 @@
 ||matomo.chnprice.com^
 ||matomo.chsc.dk^
 ||matomo.chu-montpellier.fr^
-||matomo.cibtvisas.com^
 ||matomo.cinster.online^
 ||matomo.cirad.fr^
 ||matomo.cityway.fr^
@@ -62491,7 +62408,6 @@
 ||mdhv.io^
 ||mdjaqbmzrwrcx.space^
 ||mdjjnuoynxfwr.site^
-||mdmexclusives.com^
 ||mdnf30-cdn-settings.appsflyersdk.com^
 ||mdnf30-gcdsdk.appsflyersdk.com^
 ||mdnf30-launches.appsflyersdk.com^
@@ -62994,7 +62910,6 @@
 ||metasvss.com^
 ||metatefangled.cyou^
 ||metateress.com^
-||metatrace.me^
 ||metatrckpixel.com^
 ||metaxads.com^
 ||metaxsoft.com^
@@ -64529,7 +64444,6 @@
 ||milesmedia.122.2o7.net^
 ||milfattract.com^
 ||milffinder.com^
-||milfroom.com^
 ||militaryapp.net^
 ||miliumdiscern.qpon^
 ||milkersagallop.rest^
@@ -64995,7 +64909,6 @@
 ||moa-upload-online.coloros.com^
 ||moa-upload-sg.allawnos.com^
 ||moa.mediaoutcast.com^
-||moadoopsouwhast.net^
 ||moai-dev-samsung.com^
 ||moamao.shop^
 ||moanfultirls.click^
@@ -65267,7 +65180,6 @@
 ||mon.be.xiaomi.com^
 ||mon.byteoversea.com^
 ||mon.capcutapi.us^
-||mon.isnssdk.com^
 ||mon.sgsnssdk.com^
 ||mon.snssdk.com^
 ||mon.tiktokv.com^
@@ -65364,7 +65276,6 @@
 ||monkeytracker.cz^
 ||monkismtheban.com^
 ||monmatomo.com^
-||mono-media.de^
 ||monoazotupelos.com^
 ||monoclick.top^
 ||monocular-agency.com^
@@ -65674,13 +65585,11 @@
 ||mrdarkweb.link^
 ||mrdmca.com^
 ||mreg.hit.gemius.pl^
-||mremoteng.com^
 ||mrfmoudskehdb.online^
 ||mrgr.me^
 ||mrhop.com^
 ||mrk9i.68f82797bfbea7353c504803.click^
 ||mrket.ubmfashion.com^
-||mrkmspico.com^
 ||mrktmtrcs.net^
 ||mrkuxdcbnqdiv.site^
 ||mrmnd.com^
@@ -65692,7 +65601,6 @@
 ||mrpunter1.fr^
 ||mrsbengrfwhun.online^
 ||mrskincash.com^
-||mrsweaterltd.com^
 ||mrtnsvr.com^
 ||mrtouklnhgra.firebaseapp.com^
 ||mrwhippyhire.co.uk^
@@ -65811,7 +65719,6 @@
 ||mstrhakr-tools.goatcounter.com^
 ||mstw.net^
 ||msv53-sh-mortar.mschosting.com^
-||msvcp120.com^
 ||msw67.cafe24.com^
 ||mt-ad-lgsmartad-com.aws-prd.net^
 ||mt-api.itpub.cloud^
@@ -66219,7 +66126,6 @@
 ||mydisplay.ctfile.com^
 ||mydreamday.fr^
 ||mydreamdegree.com^
-||mydrive.effem.com^
 ||mydsp.io^
 ||myeasetrack.com^
 ||myeliccaqueartel.cyou^
@@ -66324,7 +66230,6 @@
 ||mytelhandys.de^
 ||mytemp.website^
 ||mythdev.b-cdn.net^
-||mythex.ai^
 ||mythings.com^
 ||mythtracker.com^
 ||mythusaptera.cfd^
@@ -66569,7 +66474,6 @@
 ||nationalcasinolp.com^
 ||nationaldailydeal.com^
 ||nationalmediaspots.com^
-||nationalnonwovens.com^
 ||nationalposttoday.com^
 ||nationaltrust.edge.nc0.co^
 ||nationwidebodyparts.com.102.122.2o7.net^
@@ -66644,7 +66548,6 @@
 ||navigator-analytics.tweakwise.com^
 ||navigator.io^
 ||navilytics.com^
-||navlek.com^
 ||navrcholu.cz^
 ||navy9gear.com^
 ||navyrecentuproot.com^
@@ -67159,6 +67062,7 @@
 ||nhu33dnzd.com^
 ||nhvwznuygysno.site^
 ||nhwfqtzcftqxi.site^
+||nhxtomb39.com^
 ||nhycjw-cdn-settings.appsflyersdk.com^
 ||nhycjw-conversions.appsflyersdk.com^
 ||nhycjw-inapps.appsflyersdk.com^
@@ -67204,7 +67108,6 @@
 ||nidehetaira.com^
 ||nidhi.iexist.in^
 ||nidiv.com^
-||nidolwfkiaw.in^
 ||niduspraisesbatoon.cfd^
 ||nieb57le3rfut6.cfd^
 ||nieceblowierpsyllid.cyou^
@@ -67482,6 +67385,9 @@
 ||nodctzeikfjzt.online^
 ||noddimomble.rest^
 ||noddus.com^
+||node.castflowzone.com^
+||node.flowmediaworks.com^
+||node.playflowtech.com^
 ||nodenotify.com^
 ||nodeviro.com^
 ||nodvfmxwshviq.website^
@@ -67544,7 +67450,6 @@
 ||noochouhaureepu.com^
 ||noodle.backmarket.io^
 ||noodlewavetx.com^
-||nookgobay.com^
 ||noone.ren^
 ||noonewillshop.com^
 ||nooseamazingbatch.com^
@@ -67672,7 +67577,6 @@
 ||novusbet.com^
 ||now.ge^
 ||nowaymail.com^
-||nowefilmyonline.pl^
 ||nowicki.olsztyn.pl^
 ||nowina.info^
 ||nowinteract.com^
@@ -68202,7 +68106,6 @@
 ||obigcmtcsmfgu.online^
 ||obiismsimaret.com^
 ||obituryads.com^
-||objektdeck.de^
 ||obkom.net.ua^
 ||oblbafahuvebz.online^
 ||oblivioncertain.com^
@@ -68417,6 +68320,7 @@
 ||odrunjcvsdcgx.space^
 ||ods-telemetry-server.dev.oa.yo-digital.com^
 ||odsauluxryqyw.online^
+||odsp.net^
 ||odxvj-fii5.marysasha20520.workers.dev^
 ||odxxkeomesoiv.space^
 ||odybnqyzqzdab.space^
@@ -68444,6 +68348,7 @@
 ||oextplipifchm.online^
 ||of-results.com^
 ||of224usrpq.com^
+||of591gg51je8tj.cfd^
 ||ofbbkeaf.in^
 ||ofdduvfxqlinh.online^
 ||ofdigrnikzqvp.space^
@@ -68473,9 +68378,7 @@
 ||office365-ff2ac.web.app^
 ||officeinnovations.co.za^
 ||officeklafter.com^
-||officence.com^
 ||officeon.ch.ma^
-||official-global.wixstudio.com^
 ||official-kmspico.com^
 ||officialdtspharmacy.shop^
 ||officialfixdessertchocolatier.com^
@@ -68503,7 +68406,6 @@
 ||ofterdurwanencoder.cfd^
 ||oftlydirdsoftas.cfd^
 ||oftmnsrnhkmtu.site^
-||oftoggsfu.in^
 ||oftwxfnfhfjdy.site^
 ||oftyyy-cdn-settings.appsflyersdk.com^
 ||oftyyy-inapps.appsflyersdk.com^
@@ -68660,7 +68562,6 @@
 ||okoumegastful.com^
 ||okp.dailytechinsight.com^
 ||okpana.com^
-||okpool.top^
 ||okr.sbdv.ru^
 ||oktatasicentrum.uw.hu^
 ||oktopost.com^
@@ -69055,7 +68956,6 @@
 ||ooniu.com^
 ||ooo.goatcounter.com^
 ||oop-installer-gl.heytapmobile.com^
-||oopt.fr^
 ||oorcec-cdn-settings.appsflyersdk.com^
 ||oorcec-inapps.appsflyersdk.com^
 ||oorcec-launches.appsflyersdk.com^
@@ -69452,6 +69352,7 @@
 ||os.shutterfly.com^
 ||osa.s24-media.immobilienscout24.de^
 ||osamadada.com^
+||osamagenius.com^
 ||osamahit.com^
 ||osamaimpact.com^
 ||osamanamana.com^
@@ -69888,7 +69789,6 @@
 ||owsemormyre.qpon^
 ||owserv.aniview.com^
 ||owulszubefens.site^
-||owvawbor.in^
 ||owy6om-attr.appsflyersdk.com^
 ||owy6om-cdn-settings.appsflyersdk.com^
 ||owy6om-conversions.appsflyersdk.com^
@@ -69916,7 +69816,6 @@
 ||oxidy.com^
 ||oxkmx5n.bond^
 ||oxkoydqryeghe.online^
-||oxlephandrium.org^
 ||oxlikeunkin.com^
 ||oxlqojvewyjni.site^
 ||oxlrblhsjtafa.space^
@@ -70109,6 +70008,7 @@
 ||p7cloud.net^
 ||p7en1b-adrevenue.appsflyersdk.com^
 ||p7w3bmhmns.com^
+||p86ynzme7.com^
 ||p8dn7fp1liosd47cq1r3sb455.litix.io^
 ||p8gqgig06jfmkscusudhmh9hn.litix.io^
 ||p8lqar-cdn-settings.appsflyersdk.com^
@@ -70397,7 +70297,6 @@
 ||pangolin-sdk-toutiao.com^
 ||pangolin-sdk-toutiao1.com^
 ||pangolin.snssdk.com^
-||pangolin16.isnssdk.com^
 ||pangolin16.sgsnssdk.com^
 ||pangsymmory.com^
 ||pangylmldrtia.website^
@@ -70767,7 +70666,6 @@
 ||pcfg.wps.cn^
 ||pcgamescracks.com^
 ||pcgameshackcenter.com^
-||pchelpsoft.com^
 ||pchistory.net^
 ||pcil.blufysh.com^
 ||pcinfo.secl.cc^
@@ -70817,9 +70715,6 @@
 ||pdeoebbbqpjdv.space^
 ||pdf-flows.com^
 ||pdf-sprint.com^
-||pdf-toolz.com^
-||pdfixer.com^
-||pdfxd.com^
 ||pdgifgpbfasrb.online^
 ||pdgpnhkixqobm.online^
 ||pdhczgyipnutk.website^
@@ -71191,7 +71086,6 @@
 ||pgdskofjaloka.si^
 ||pgdt.gtimg.cn^
 ||pgfjqiqeylqmc.online^
-||pggame365.agency^
 ||pggdywlfvxmqz.site^
 ||pghub.io^
 ||pghvozjaunkac.online^
@@ -71423,7 +71317,6 @@
 ||pigsneyyfacks.cfd^
 ||pigstykea.cyou^
 ||pigyardocrea.cyou^
-||pihatggmav.in^
 ||pihiyzipfhxeh.website^
 ||piilzpumrozlb.space^
 ||piiuxacppeqrh.website^
@@ -72823,7 +72716,6 @@
 ||playerhq.co^
 ||playershub.partners^
 ||playfast-online.de^
-||playflowtech.com^
 ||playfulavenue.biz^
 ||playfulbuffet.com^
 ||playfulcabin.pro^
@@ -72952,6 +72844,7 @@
 ||plugin-analytics.slatedigital.com^
 ||plugin-check.egret.com^
 ||plugin-docs.goatcounter.com^
+||plugin.ai.partner-alphaintent.com^
 ||plugin.ws^
 ||plugins.soclminer.com.br^
 ||pluginsforyou.com^
@@ -73224,7 +73117,6 @@
 ||pookabenzine.cyou^
 ||pool.liftdsp.com^
 ||pooldayshop.shop^
-||poolfreunde.com^
 ||poolik-cdn-settings.appsflyersdk.com^
 ||poolik-launches.appsflyersdk.com^
 ||poolik-skadsdkless.appsflyersdk.com^
@@ -73308,7 +73200,6 @@
 ||pornodanke.com^
 ||pornoegg.com^
 ||pornravage.com^
-||pornrewind.com^
 ||pornstreet.com^
 ||porntez.com^
 ||porntrack.com^
@@ -73600,6 +73491,7 @@
 ||powr-counter.herokuapp.com^
 ||powufhhmbkcpk.website^
 ||powv1deo.cc^
+||powvideo.net^
 ||poxedtigress.com^
 ||poznaj3miasto.pl^
 ||poznajmysie.pl^
@@ -73834,7 +73726,6 @@
 ||pressize.com^
 ||pressms.ru^
 ||prestige-client.lovable.app^
-||prestigue.de^
 ||pretloves.goatcounter.com^
 ||pretty-fly4.com^
 ||pretty-fly4.net^
@@ -73874,6 +73765,7 @@
 ||prijava-logare.firebaseapp.com^
 ||primaryads.com^
 ||primasphobist.com^
+||primavo24.de^
 ||prime-ever.com^
 ||primead.jp^
 ||primebit.com^
@@ -74041,7 +73933,6 @@
 ||proedgeinc.com^
 ||proewildfire.cn^
 ||proext.com^
-||prof-vet.com^
 ||profero.com^
 ||professionalequipment.com.102.122.2o7.net^
 ||professionaltrafficmonitor.com^
@@ -74090,6 +73981,7 @@
 ||programmaticnexus.com^
 ||programmaticx.ai^
 ||programmershideaway.goatcounter.com^
+||prohosts.org^
 ||proinged.org.ar^
 ||proishestviyagoodru.vercel.app^
 ||projebiz.com^
@@ -74242,7 +74134,6 @@
 ||proxistore.com^
 ||proxmox-scripts.com^
 ||proxtrend.com^
-||proxuz.com^
 ||proxyelite.info^
 ||proxyhog.com^
 ||proxyhog.prisma-data.net^
@@ -74267,7 +74158,6 @@
 ||prudsys-rde.de^
 ||prudycrest.cfd^
 ||pruertpexofjf.online^
-||prulna.com^
 ||prutahslaneminge.cyou^
 ||prutaozonic.cfd^
 ||prvk.io^
@@ -74434,6 +74324,7 @@
 ||pubeasy.io^
 ||pubexchange.com^
 ||pubfeed.linkby.com^
+||pubfox.funkedigital.de^
 ||pubfuture-ad.com^
 ||pubfuture-cdn.com^
 ||pubfuture-ssp.com^
@@ -74610,7 +74501,6 @@
 ||pureclarity.net^
 ||purelypulse.media^
 ||purenestx.info^
-||purepulsenow.me^
 ||purevideo.com^
 ||purina.com.102.122.2o7.net^
 ||purinaone.com.102.122.2o7.net^
@@ -75256,7 +75146,6 @@
 ||qombiology.ir^
 ||qomskihybqgld.site^
 ||qontomsg08.web.app^
-||qonuwooqefi.autos^
 ||qonyorfwzzwdo.site^
 ||qooic.com^
 ||qoopler.ru^
@@ -75592,6 +75481,7 @@
 ||qyatbxovmbznu.website^
 ||qycrmomjfzjhv.site^
 ||qycstfgolflhu.online^
+||qyejov5qqbibkv1.cfd^
 ||qyexjolwpv6wvgbet5wp.cfd^
 ||qyfkhibpaggzg.space^
 ||qyhyypnoyzqkr.online^
@@ -75831,7 +75721,6 @@
 ||rainstormbloom.com^
 ||rainviolet.com^
 ||rainydaydogpark.com^
-||raisefx.com^
 ||raisinggrannyexplode.com^
 ||raisingpeppermint.com^
 ||raj.bet^
@@ -75870,7 +75759,6 @@
 ||ramexnightie.com^
 ||ramismguarabu.qpon^
 ||ramissio.com^
-||rammap.com^
 ||rammassanimoso.click^
 ||ramp.city^
 ||rampidads.com^
@@ -75916,7 +75804,6 @@
 ||rapidfax.com.102.122.2o7.net^
 ||rapidfire.cc^
 ||rapidfoxengine.com^
-||rapidglow.me^
 ||rapidhits.net^
 ||rapidlylarrup.space^
 ||rapidlylassoed.qpon^
@@ -76103,6 +75990,7 @@
 ||rdemlukxlxtrj.online^
 ||rdg.today^
 ||rdhrtfdrttyuyk.site^
+||rdhrtfdrttyuyk.world^
 ||rdiul.com^
 ||rdjhnucipcrbr.site^
 ||rdmnisjfbdrbl.space^
@@ -76202,7 +76090,6 @@
 ||realpopbid.com^
 ||realpush.media^
 ||realpush.pro^
-||realsh.xyz^
 ||realsimple.com.102.122.2o7.net^
 ||realsrv.com^
 ||realsrvcdn.com^
@@ -76519,7 +76406,6 @@
 ||reindeermaple.biz^
 ||reindeermaple.mobi^
 ||reindeersea.com^
-||reinvigorate.net^
 ||reiscortezia.adv.br^
 ||reiseklarheit.de^
 ||reishus.de^
@@ -76569,7 +76455,6 @@
 ||relateddigital.com^
 ||relatedgrouptest.com^
 ||relaxafford.com^
-||relaxunwinrech.com^
 ||relay-event.talkie-ai.com^
 ||relay.fiverr.com^
 ||relay.lecoindudiabetique.com^
@@ -76627,7 +76512,6 @@
 ||remicareveals.cyou^
 ||remintrex.com^
 ||remixbistro.com^
-||remixos.org^
 ||remoinertunesole.web.app^
 ||remontujemysami.pl^
 ||remoredo.com^
@@ -76697,7 +76581,6 @@
 ||replotthereas.cfd^
 ||replumewiller.cfd^
 ||replumyapped.click^
-||replusstore.com^
 ||repo.075a3e36a0a52dcbc568c05788e8a713.biz^
 ||repocket.com^
 ||reporo.net^
@@ -77129,7 +77012,6 @@
 ||rhilxpozhkzrz.site^
 ||rhinoaffiliates.com^
 ||rhinoseo.com^
-||rhiz0.me^
 ||rhizoidbrassic.cyou^
 ||rhl8r3dkc.com^
 ||rhmkttrack.com^
@@ -77216,7 +77098,6 @@
 ||rigidconcrete.ca^
 ||rigidlyhefty.com^
 ||rigorbummer.cyou^
-||rigoyers.net^
 ||riilabmhzs.icu^
 ||riilowasuc.icu^
 ||rik.vip^
@@ -77288,6 +77169,7 @@
 ||ritzyrepresentative.com^
 ||rivageaerily.cfd^
 ||rivagestucking.qpon^
+||rival.cz^
 ||rivcash.com^
 ||riveledstyrol.com^
 ||riverbed.pl^
@@ -77510,7 +77392,6 @@
 ||rog-telemetry-api-dndmh0bge9ggbqeq.canadacentral-01.azurewebsites.net^
 ||rogde.adocean.pl^
 ||rogence.co^
-||rogersmedia.com^
 ||rogerssportsandmedia.com^
 ||rogios.cyou^
 ||rogssxuugpupx.space^
@@ -78080,7 +77961,6 @@
 ||ruby.ops.iec.ch^
 ||rubyblossom.org^
 ||rubyblu.com^
-||rubyburst.com^
 ||rubymoonwinery.com^
 ||rubytuesdaymusic.de^
 ||ruckletwiddly.cfd^
@@ -78431,7 +78311,6 @@
 ||ryios.com^
 ||ryminos.com^
 ||ryokanoutbled.com^
-||ryokorouter.com^
 ||ryosrwwsczzpe.site^
 ||rypjpineo.com^
 ||ryrgmzvkqhgni.site^
@@ -78446,7 +78325,6 @@
 ||ryvmfussmajcp.site^
 ||rywqdawixhkub.site^
 ||ryxpsssrmbhzl.site^
-||ryzyniyhefu.autos^
 ||rza.pmu.fr^
 ||rzayyzjnrynph.space^
 ||rzetsd57687iguyicuyiu-sd7g9oifyuthrdjufigku.teemill.com^
@@ -78515,6 +78393,7 @@
 ||s.la-spa.fr^
 ||s.lenovo.com^
 ||s.magic-mirror.biz^
+||s.ml-attr.com^
 ||s.nuismak.com^
 ||s.onlinharshmadia.com^
 ||s.opensend.com^
@@ -79067,7 +78946,6 @@
 ||saunazelt-shop.com^
 ||savamea.org^
 ||savannahadventureslimited.com^
-||savantwaxwing.cyou^
 ||savaspinfr.fr^
 ||savaspinfrance.fr^
 ||savaspinscasino.fr^
@@ -79283,7 +79161,6 @@
 ||scopelight.com^
 ||scopemarkets.com^
 ||scoredcasino.fr^
-||scores24.live^
 ||scornfulleg.com^
 ||scotermarsoon.cyou^
 ||scotersbelock.com^
@@ -79308,7 +79185,6 @@
 ||scratch2cash.com^
 ||scratchy-trick.com^
 ||scratchyhook.com^
-||scrcpy.net^
 ||scrcpy.org^
 ||screartincal.com^
 ||screechingfurniture.com^
@@ -79561,7 +79437,6 @@
 ||searchgateway.net^
 ||searchignite.com^
 ||searchmarketing.com^
-||searchmarquis.com^
 ||searchmiracle.com^
 ||searchpeack.com^
 ||searchpoweronline.com^
@@ -79715,8 +79590,6 @@
 ||seeklocalcrushes.com^
 ||seekmo.com^
 ||seekmyshop.com^
-||seekurixapp.com^
-||seekurixtechs.com^
 ||seemaicees.xyz^
 ||seemerscriers.cyou^
 ||seenitro.com^
@@ -82129,7 +82002,6 @@
 ||showheroes.com^
 ||showilyaletap.com^
 ||showkeyplus.org^
-||showlast.me.uk^
 ||showmelinks.com^
 ||showmelocal.com^
 ||showmethat.click^
@@ -82137,7 +82009,6 @@
 ||showsclicka.com^
 ||shpgceahdtjsh.site^
 ||shredlab-bike-academy-sauerland.de^
-||shredos.net^
 ||shreecement.in^
 ||shrfbdg004.com^
 ||shrikesanopias.cyou^
@@ -82214,6 +82085,7 @@
 ||siftedcentro.com^
 ||siftoctaveuntimed.qpon^
 ||sighingrastus.com^
+||sighterthis.cfd^
 ||sigma-agentlog-mumusdk.proxima.nie.netease.com^
 ||sigma-statistics-push.proxima.nie.easebar.com^
 ||sigmawizard.com^
@@ -82344,7 +82216,6 @@
 ||sindonpavis.cyou^
 ||sinescaffoy.com^
 ||sinfo.dtcidev.co^
-||sinfoon.com^
 ||singeseczemas.cfd^
 ||singledatetime.com^
 ||singleencycl.com^
@@ -82698,7 +82569,6 @@
 ||slonkarunaclaret.cyou^
 ||sloomarock.com^
 ||slooshsnarer.com^
-||slootz.io^
 ||slopeac.com^
 ||slopedcharter.com^
 ||slotexoofficiel.fr^
@@ -83372,7 +83242,6 @@
 ||smugismloper.cfd^
 ||smugnow.com^
 ||smutserver.com^
-||smvisa.co.il^
 ||smvxwnlahkdea.online^
 ||smy.iheart.com^
 ||smyrcdnzlpgql.online^
@@ -83633,7 +83502,6 @@
 ||soft-care.autos^
 ||soft-com.biz^
 ||soft-queen-7e9a.maggiejonhson23.workers.dev^
-||soft.wsyhn.com^
 ||soft4click.com^
 ||softalliance.org^
 ||softaseelier.cfd^
@@ -83864,7 +83732,6 @@
 ||sortsummer.com^
 ||sorwmmpga.com^
 ||soshake.com^
-||soshutech.com^
 ||sosilapu.org^
 ||soslandpublishing.122.2o7.net^
 ||sosogn-21fdd.firebaseapp.com^
@@ -86809,6 +86676,7 @@
 ||static.doubleclick.net^
 ||static.fd-api.com^
 ||static.fengkongcloud.com^
+||static.filecr.com^
 ||static.fleshlight.com^
 ||static.g.iqiyi.com^
 ||static.game.xiaomi.com^
@@ -87820,7 +87688,6 @@
 ||stootribston.click^
 ||stopads-now.com^
 ||stopcast.net^
-||stopdecrypter.com^
 ||storader.com^
 ||storage-ad.com^
 ||storageimagedisplay.com^
@@ -87831,6 +87698,7 @@
 ||storeoficialguadalajara.com^
 ||storeslope.com^
 ||storetail.io^
+||storetally.com^
 ||storeypassman.cfd^
 ||storing-analytics.clickiq.workers.dev^
 ||storj.cloud^
@@ -88441,6 +88309,7 @@
 ||swarfamlikar.com^
 ||swarmpush.com^
 ||swarmylenismutton.qpon^
+||swarovskieuoff.shop^
 ||swarrypotworkwoak.cfd^
 ||swartyhemera.com^
 ||swasc.homedepot.ca^
@@ -88574,7 +88443,6 @@
 ||syllabirepository.com^
 ||sylnia-butik.com^
 ||syloger.com^
-||sylu.net^
 ||sylvanpestful.rest^
 ||sylverlight.net^
 ||sylviamund.com^
@@ -88611,12 +88479,14 @@
 ||sync.michao-ssp.com^
 ||sync.mtflll-system.live^
 ||sync.nativeagents.ai^
+||sync.openssp.net^
 ||sync.outbrain.com^
 ||sync.pmbmonetize.live^
 ||sync.progrtb.com^
 ||sync.quantumdex.io^
 ||sync.rambler.ru^
 ||sync.revantage.io^
+||sync.rmdsp.ru^
 ||sync.rtbplatform.ru^
 ||sync.sharethis.com^
 ||sync.shinobi.jp^
@@ -88644,7 +88514,6 @@
 ||synctrack.io^
 ||syndicatedsearch.goog^
 ||synemalipoma.cfd^
-||synergize.co^
 ||synergy-e.com^
 ||synergy-telemetry.solidigm.com^
 ||synergytek.com.tw^
@@ -88660,6 +88529,7 @@
 ||syophwynthyed.space^
 ||syphborlase.cfd^
 ||syphonquinon.com^
+||syputeafyvy.autos^
 ||syriacgrumose.com^
 ||syrianeffront.rest^
 ||syrinxpc.com^
@@ -88916,6 +88786,7 @@
 ||t1cbg2-conversions.appsflyersdk.com^
 ||t1cbg2-launches.appsflyersdk.com^
 ||t1p-adtech.aws.route71.net^
+||t1qgxrijg88bhvlq67ik1kgtf.cfd^
 ||t1tgame.com^
 ||t1ufw6nz5f.com^
 ||t2.aboutyou.de^
@@ -90854,7 +90725,6 @@
 ||thebigclash.fr^
 ||thebitqtapp.com^
 ||theblockopedia.com^
-||thebloxstrap.com^
 ||thebombadils.com^
 ||theborgata.com.102.122.2o7.net^
 ||thebrave.io^
@@ -91219,10 +91089,10 @@
 ||timon.zijieapi.com^
 ||timonom.com^
 ||timothechauvet.goatcounter.com^
+||timothyabutler.shop^
 ||timpromos.com.br^
 ||timum.shop^
 ||tinaborg.com^
-||tinchapvietnam.com.vn^
 ||tindung24h.com^
 ||tinfulsreflooduphang.cyou^
 ||tingesfretum.com^
@@ -91519,6 +91389,7 @@
 ||tmi.telekom.de^
 ||tmib6n-cdn-settings.appsflyersdk.com^
 ||tmkziuhyhasal.space^
+||tmll7.com^
 ||tmltinnljmoll.online^
 ||tmmp.io^
 ||tmn.today^
@@ -91578,7 +91449,6 @@
 ||tnc0-normal-my.tiktokv.com^
 ||tnc0-normal-useast1a.tiktokv.com^
 ||tnc16-alisg.byteoversea.com^
-||tnc16-alisg.isnssdk.com^
 ||tnc16-normal-no1a.tiktokv.eu^
 ||tnc16-normal-us-ttp.capcutapi.us^
 ||tnc16-normal-us-ttp2.capcutapi.us^
@@ -91590,7 +91460,6 @@
 ||tnc16-platform-useast2a.tiktokv.com^
 ||tnc16-sg.hypic.com^
 ||tnc16-useast1a.byteoversea.com^
-||tnc16-useast1a.isnssdk.com^
 ||tnc19-normal-no1a.tiktokv.eu^
 ||tnc19-normal-useast5.tiktokv.us^
 ||tnc19-normal-useast8.tiktokv.us^
@@ -91678,7 +91547,6 @@
 ||tofqldmutnvdda.com^
 ||toftmenlenaean.cyou^
 ||togatecouthly.com^
-||togegaiceqa.autos^
 ||togel22.com^
 ||togel99.com^
 ||togelholic.com^
@@ -91751,7 +91619,6 @@
 ||tonousjigglyresmelt.cfd^
 ||tonsquare-dapp.vercel.app^
 ||tonsuremammies.qpon^
-||tontent.powvideo.net^
 ||tonzz3.ru^
 ||toobee.it^
 ||toodblackrun.com^
@@ -93006,7 +92873,6 @@
 ||tracksunrise.com^
 ||trackuity.com^
 ||trackuu.cloud^
-||trackview.net^
 ||trackvoluum.com^
 ||trackwbamedia.com^
 ||trackwilltrk.com^
@@ -93034,7 +92900,6 @@
 ||tradeviewforex.com^
 ||tradexexpertfxcourse.com^
 ||tradezila.com^
-||trading-212.de^
 ||trading-ad.net^
 ||trading-area.fintradix-v4.com^
 ||trading-area.lotmentcapital-v3.com^
@@ -93203,6 +93068,7 @@
 ||travenicora.com^
 ||travflakxdncm.site^
 ||travidia.com^
+||travisa.com^
 ||travtjansten.se^
 ||traxex.gannettdigital.com^
 ||traxxas-de.com^
@@ -93572,7 +93438,6 @@
 ||trysorelle.com^
 ||trystpage.com^
 ||trytfh.com^
-||trywellnee.com^
 ||tryzens-analytics.com^
 ||ts-ads.info^
 ||ts-analysis.shoalter.com^
@@ -94498,7 +94363,6 @@
 ||ukrjtyqqomrof.online^
 ||ukrnkadtkauzl.website^
 ||ukuleqasforsalesre.com^
-||ukvisaportal.com^
 ||ukzkkfpeqhuue.site^
 ||ul.jiggleroctene.cyou^
 ||ulaacsljlamnl.online^
@@ -94519,7 +94383,6 @@
 ||ulixes.pl^
 ||ulj2m26mv65ff06mjk2g9umq4.litix.io^
 ||ulkwsxqatkgzq.site^
-||ulm.ac.id^
 ||ulmidxwcnglah.online^
 ||ulmusunkink.click^
 ||ulog-hb1az1.v4.ksapisrv.com^
@@ -94557,14 +94420,12 @@
 ||ultracomb.com.ar^
 ||ultracuttingboard.com^
 ||ultrahazardous.web.app^
-||ultrahomes.de^
 ||ultraimpression.jp^
 ||ultraind.in^
 ||ultramercial.com^
 ||ultraomelette.com^
 ||ultrapartners.com^
 ||ultrapay.net^
-||ultrasrv.de^
 ||ultratime.info^
 ||ultravalid.com^
 ||ultsearch.com^
@@ -95141,7 +95002,6 @@
 ||unbegames.goatcounter.com^
 ||unbeingamhar.cfd^
 ||unbenddoffsbylaw.qpon^
-||unbindgear.com^
 ||unbitvenefic.qpon^
 ||unblockia.com^
 ||unboundmundil.shop^
@@ -95188,7 +95048,6 @@
 ||understandingnewgraded.weebly.com^
 ||understandinstalledalfred.com^
 ||understoodocean.com^
-||underthebulb.co^
 ||undertone.com^
 ||underwaterroyal.com^
 ||undiantogel.com^
@@ -95883,6 +95742,7 @@
 ||utgwxrgflebzv.online^
 ||uther-pdo.com^
 ||utherpsedera.cyou^
+||utherverse.com^
 ||utilient.com^
 ||utils-marking-google-analytics.skyairline.com^
 ||utils.mediageneral.net^
@@ -96086,6 +95946,7 @@
 ||v16-feed-ad.ap4r.com.edgesuite.net^
 ||v1adserver.com^
 ||v1ghju5hw3h4xk9e2m6pw5lw.cfd^
+||v1ph3ijhxzvh9l1w.cfd^
 ||v1uvht-cdn-settings.appsflyersdk.com^
 ||v1uvht-inapps.appsflyersdk.com^
 ||v1uvht-launches.appsflyersdk.com^
@@ -96229,7 +96090,6 @@
 ||validclick.com^
 ||validem.com^
 ||validity-analytics.humanitix.com^
-||validrive.org^
 ||valis-cpx.jp^
 ||valleyhouse.com^
 ||valmarfr.fr^
@@ -96303,6 +96163,7 @@
 ||vast.adtonos.com^
 ||vast.aniview.com^
 ||vast.doubleverify.com^
+||vast.livesex.com^
 ||vast.mangomediaads.com^
 ||vastadvensentframe.click^
 ||vastestgigi.com^
@@ -96456,7 +96317,6 @@
 ||vegasinoenligne.fr^
 ||vegasinofrance.fr^
 ||vegasnova.com^
-||vegasnovaglobal.com^
 ||vegasplus1.fr^
 ||vegaspluscasino1.fr^
 ||vegasplusfr.fr^
@@ -96730,7 +96590,6 @@
 ||via-ads-api.viavarejo.com.br^
 ||via.batch.com^
 ||viaarena.com^
-||viabackwards.org^
 ||viabcp.clientemovil.com^
 ||viableconferfitting.com^
 ||viablekimcheecommise.qpon^
@@ -96833,7 +96692,6 @@
 ||videocast-analytics.emeritus.org^
 ||videocdnmetrika.com^
 ||videocdnmetrika21.com^
-||videocdnmetrika51.com^
 ||videocdnmetrika65.com^
 ||videocdnmetrika70.com^
 ||videocdnmetrika72.com^
@@ -96860,7 +96718,6 @@
 ||videovein.com^
 ||videowalldirect.com^
 ||videowood.tv^
-||vider-pl.pl^
 ||vider.info.pl^
 ||videxx.pro^
 ||vidik.co^
@@ -97108,7 +96965,6 @@
 ||visitstreamer.com^
 ||visitthefix.com^
 ||visitweb.com^
-||visitygo.io^
 ||visoon-dai.com^
 ||visor.sberbank.ru^
 ||visor.sbrf.ru^
@@ -97889,7 +97745,6 @@
 ||waid-production-analytics-public-1489118097.us-east-1.elb.amazonaws.com^
 ||waikikitarifa.com^
 ||waipu-ad.tv^
-||waircut.com^
 ||waistcoataskeddone.com^
 ||wait-page.eu^
 ||wait8hurl.com^
@@ -97943,7 +97798,6 @@
 ||wangsu-smetrics.redhat.com.edgekey.net^
 ||wangunsreplate.com^
 ||wangunszeguha.qpon^
-||wankgod.com^
 ||wanletuboid.cfd^
 ||wannaknowmysecret.com^
 ||wannonc.fr^
@@ -98037,7 +97891,6 @@
 ||watchmovies.just4umedia.com^
 ||watchmygf.net^
 ||watchtowerguard.com^
-||watchtry.com^
 ||watchvideo.pl^
 ||watchvideoplayer.com^
 ||watercut.com.my^
@@ -98058,7 +97911,6 @@
 ||wauqlvilrunuc.site^
 ||waust.at^
 ||wave.outbrain.com^
-||wavebrowser.co^
 ||wavebrowser.com^
 ||waveletiricize.cfd^
 ||wavesend.ru^
@@ -98135,7 +97987,6 @@
 ||wcloqwryivfah.website^
 ||wclubdubai.com^
 ||wcnoyimy.com^
-||wcomhost.com^
 ||wcp.taobao.com^
 ||wcpkckormoghp.website^
 ||wcqhsdaymcusc.space^
@@ -98180,7 +98031,6 @@
 ||weaplink.com^
 ||wearadmiration.com^
 ||wearbreeze.de^
-||wearcutenow.com^
 ||wearelocka.com^
 ||wearemiq.com^
 ||wearenalytics.com^
@@ -98368,7 +98218,6 @@
 ||webhooks.sonshaw.com^
 ||webiklan.com^
 ||webinstats.com^
-||webjoining.com^
 ||webjudionline.com^
 ||webkamery-krkonose.cz^
 ||webkatalog.li^
@@ -99058,7 +98907,6 @@
 ||windows-display-service.com^
 ||windows-line.com^
 ||windows-pro.net^
-||windows.day^
 ||windows.fileopener.org^
 ||windowstan.com^
 ||windowthrilling.com^
@@ -99086,7 +98934,6 @@
 ||wingtalks.com^
 ||winingnitery.qpon^
 ||winingtacklerzonnar.cfd^
-||wininit.sbs^
 ||wink-es.affex.org^
 ||winkleads.com^
 ||winlinebet.com^
@@ -99114,7 +98961,6 @@
 ||wintricksbanner.googlepages.com^
 ||wintub.com^
 ||winunique1.fr^
-||winutyigobi.autos^
 ||winvestments.co.uk^
 ||winvvv.com^
 ||winycurite.com^
@@ -99364,7 +99210,6 @@
 ||wonguprisen.click^
 ||woniu.com^
 ||wonkierboca.com^
-||wontent.powvideo.net^
 ||wonvlbctthsve.online^
 ||woobi.com^
 ||wooboo.com.cn^
@@ -99435,6 +99280,7 @@
 ||wormdistressedunit.com^
 ||wormssatins.qpon^
 ||wormyyeechuveitic.cyou^
+||worncalmy.cfd^
 ||worrelfunis.rest^
 ||worrisomepractice.com^
 ||worryephodszetas.cyou^
@@ -99948,6 +99794,7 @@
 ||x6g5xvk3rvpwkwyx.cyou^
 ||x6img.com^
 ||x6y1.com^
+||x6y2.com^
 ||x70wk5e54.com^
 ||x781w71m0j.com^
 ||x7i0.com^
@@ -100074,6 +99921,7 @@
 ||xdzsbb-launches.appsflyersdk.com^
 ||xe1teq.ru^
 ||xeb3x4yj4t.com^
+||xebjnarv.shop^
 ||xedo.me^
 ||xeeoeaoxudhxh.online^
 ||xefzrsvohnvsb.space^
@@ -100088,6 +99936,7 @@
 ||xemaabasers.rest^
 ||xemafimbles.click^
 ||xemdeal.com^
+||xemeqy7r8ikujktcx.cfd^
 ||xeno-executor.com^
 ||xenptltmlulty.online^
 ||xeoasp-cdn-settings.appsflyersdk.com^
@@ -100705,7 +100554,6 @@
 ||yellowdotdoctor.co.za^
 ||yellowishgather.com^
 ||yelpedcouture.com^
-||yelziv.com^
 ||yemeksepeti.com.102.122.2o7.net^
 ||yemenictramplescr.cyou^
 ||yen0vo-adrevenue.appsflyersdk.com^
@@ -101225,7 +101073,6 @@
 ||zakladka.org.ua^
 ||zalando-lounge.it^
 ||zaloweb.me^
-||zalukaj-film.pl^
 ||zalukaj-tv.pl^
 ||zalukaj.info.pl^
 ||zalukaj.org^
@@ -101561,8 +101408,6 @@
 ||zodertracker.com^
 ||zodiacglass.com^
 ||zog.link^
-||zohoinsights.com.au^
-||zohoinsights.eu^
 ||zoid.in^
 ||zoismundose.cfd^
 ||zoly.tech^
@@ -101572,9 +101417,7 @@
 ||zondacrypto.com^
 ||zonepa.com^
 ||zononi.com^
-||zontent.powvideo.net^
 ||zontera.com^
-||zontime.com^
 ||zoofaster.de^
 ||zoologyfibre.com^
 ||zoomanalytics.co^
@@ -101686,13 +101529,10 @@
 ||zunlen.com^
 ||zuoombttjjsmy.site^
 ||zupertech.com^
-||zuqesioduto.autos^
 ||zurwc3-cdn-settings.appsflyersdk.com^
 ||zurwc3-inapps.appsflyersdk.com^
 ||zurwc3-launches.appsflyersdk.com^
-||zusa-app.de^
 ||zusellmk.click^
-||zusesiabuwa.autos^
 ||zuuvicdn.com^
 ||zux0uc-cdn-settings.appsflyersdk.com^
 ||zux0uc-inapps.appsflyersdk.com^
